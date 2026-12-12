@@ -185,6 +185,9 @@ importers:
 
   .:
     dependencies:
+      '@ark-ui/react':
+        specifier: ^5.40.3
+        version: 5.40.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       next:
         specifier: 16.5.1
         version: 16.5.1(@types/node@20.19.43)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -195,6 +198,15 @@ importers:
         specifier: 19.3.1
         version: 19.3.1(react@19.3.1)
     devDependencies:
+      '@pandacss/dev':
+        specifier: ^2.7.0
+        version: 2.7.0(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)(postcss@8.5.23)
+      '@pandacss/preset-base':
+        specifier: 2.7.0
+        version: 2.7.0
+      '@pandacss/preset-panda':
+        specifier: 2.7.0
+        version: 2.7.0
       '@types/node':
         specifier: ^20
         version: 20.19.43
@@ -204,14 +216,49 @@ importers:
       '@types/react-dom':
         specifier: ^19
         version: 19.3.0(@types/react@19.3.3)
+      oxfmt:
+        specifier: ^0.82.0
+        version: 0.82.0
+      oxlint:
+        specifier: ^1.97.0
+        version: 1.97.0
       typescript:
         specifier: ^5
         version: 5.9.3
 
 packages:
 
+  '@ark-ui/react@5.40.3':
+    resolution: {integrity: sha512-XeZzW/gigbX+9J+DlJucrvrw9UoBIpxhhIJSkX6Vu1uLHA0427Q0KmJJfsXKl192Vo3TE/mpFvED6wUm8y7LQQ==}
+    peerDependencies:
+      react: '>=18.0.0'
+      react-dom: '>=18.0.0'
+
+  '@clack/core@1.4.3':
+    resolution: {integrity: sha512-/kr3UWNtdJfxZtPgDqUOmG2pvwlmcLGheex5yiZKdwbzZJxhV+HMNR9QNmyY5cGwTNV6LrR7Jtp+KjhUAP1qBQ==}
+    engines: {node: '>= 20.12.0'}
+
+  '@clack/prompts@1.7.0':
+    resolution: {integrity: sha512-y7/yvZ2TPAnR9+jnc00klvNNLkJiXFFrQA/hlLCcxA9a2A4zQIOimyFQ9XfwYKiGD1fb5GY8vbKIIgO8d5Tb2A==}
+    engines: {node: '>= 20.12.0'}
+
+  '@emnapi/core@1.11.3':
+    resolution: {integrity: sha512-zLpS5asjEb7lq8jYLq37N6XKaE41DIexlY1rF/z4/tIl3wo13Sqm28fRyfIsKZD+NZ8mM5RoKkpW/rBcuoSZSg==}
+
   '@emnapi/runtime@1.11.3':
     resolution: {integrity: sha512-Xz4Tpyki7XyrpbUK1jR1AhdAdaXyhhY4lZ3neLodmhpuWfy2PAQN5B46sAiU4liOXGLkHypn/qU+jvfWSCYYLA==}
+
+  '@emnapi/wasi-threads@1.2.3':
+    resolution: {integrity: sha512-ELEBe8PsLvvJ6QMr0zLt8ffvOHW/dc1m3CEzNMg7aJUv3bMaoDtw2TXyDAwkYBuroxxuHEwhRTLJSe5sya547g==}
+
+  '@floating-ui/core@1.8.0':
+    resolution: {integrity: sha512-0CIZ5itps/8x7BG8dEIhs53BvCUH2PCoogtakwRTut+Arm58sJooJ0AuZhLw2HJYIR5cMLNPBSS728sPho2khQ==}
+
+  '@floating-ui/dom@1.8.0':
+    resolution: {integrity: sha512-yXSrzeHZBTZadLOlfyhCkJHNeLJnHRnRInwdZ40L7ZiaAtrBwoYlsDrX3v5zB1Utk7CLfzcOVnVVWoXEky7Ceg==}
+
+  '@floating-ui/utils@0.2.12':
+    resolution: {integrity: sha512-HpCo8tmWzLVad5s2d19EhAz5zqrrQ6s69qd6moPMQvkOuSwDT1YgRfWSVuc4ennqrgv3OHppiOGMQ7oC13yIww==}
 
   '@img/colour@1.1.0':
     resolution: {integrity: sha512-Td76q7j57o/tLVdgS746cYARfSyxk8iEfRxewL9h4OMzYhbW4TAcppl0mT4eyqXddh6L/jwoM75mo7ixa/pCeQ==}
@@ -375,6 +422,19 @@ packages:
     cpu: [x64]
     os: [win32]
 
+  '@internationalized/date@3.12.4':
+    resolution: {integrity: sha512-M1dEn4c1U1HsSlaVR8upZtSqvXrTkHDfv18H01uCSJyjVLDxnBR38v/fMxecmlwXKR4i9HeZcmgQAPE6A+aGJQ==}
+
+  '@internationalized/number@3.6.10':
+    resolution: {integrity: sha512-3O/Lxb+GVotSWoHnDdAAMk1EZGvONa7hAKr+YCCMsSjpfbCg0Z7Yx1QrQueTCfJR+unaIBQ+yJqrN53WNPwyfA==}
+
+  '@napi-rs/wasm-runtime@1.3.0':
+    resolution: {integrity: sha512-S3gO1nTb64lybyfaHQ4MCRqCvNK34ikSCjkd56vZfSYbOpAHJ+C8Word1j98tZ2J0U8Ao8tG/d4uhSusnNbjNA==}
+    engines: {node: ^20.19.0 || ^22.13.0 || >=23.5.0}
+    peerDependencies:
+      '@emnapi/core': ^1.7.1 || 2.0.0-beta.2 || 2.0.0-beta.3 || 2.0.0-beta.4 || 2.0.0-beta.5 || 2.0.0-beta.6
+      '@emnapi/runtime': ^1.7.1 || 2.0.0-beta.2 || 2.0.0-beta.3 || 2.0.0-beta.4 || 2.0.0-beta.5 || 2.0.0-beta.6
+
   '@next/env@16.5.1':
     resolution: {integrity: sha512-D1m3eyvnEKz7i2HtYrcghprEvR5WGLI1AfVaWRmJzdWy2glqibp9r03UGhdqyR5XVKmLVvn7eABIvDDe622CgA==}
 
@@ -497,8 +557,542 @@ packages:
     cpu: [x64]
     os: [win32]
 
+  '@oxc-project/types@0.148.0':
+    resolution: {integrity: sha512-Nm4s/jB+4FpFsPhWGEC4h7rzksesmtnMXomo6rCMcg/b8zLQuOziRgkCS1fxDCXOlJB/6Q8oABOZ/OP6RIPj9A==}
+
+  '@oxfmt/binding-android-arm-eabi@0.82.0':
+    resolution: {integrity: sha512-VCKu4THx21RKLm6GskANVuZq3TMq9d6FPtGMlZuVKKmCt/J2qJmhULkHZ04c7OdcddxgnuxZRiXI9IkrzWKotA==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [arm]
+    os: [android]
+
+  '@oxfmt/binding-android-arm64@0.82.0':
+    resolution: {integrity: sha512-y2mpo+DXX7gxRbCJaBVBUbDdJ005eWQ3oA9abDbx6L08ki4CJvjYkZJdLYj63mJZCK1pNkQwX2CXtce2qlwcVA==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [arm64]
+    os: [android]
+
+  '@oxfmt/binding-darwin-arm64@0.82.0':
+    resolution: {integrity: sha512-UeXcNN7uCfLpdapfMmggkdQvu92IqMBKMe83YTbWBy1mNmdlOz6gxbbpP2mHFmpufHWj9xafDJn4OyQLmyEYbw==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [arm64]
+    os: [darwin]
+
+  '@oxfmt/binding-darwin-x64@0.82.0':
+    resolution: {integrity: sha512-nrJzDkGS3trdcy7Z9bYYjQzNcXJnF0t140CgTsYIL9R+6Jt4f271dQ4HKu+ojhNrKdBTDdriU3wbLRfJwZqNPA==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [x64]
+    os: [darwin]
+
+  '@oxfmt/binding-freebsd-x64@0.82.0':
+    resolution: {integrity: sha512-gIFcYFM2faAqIqJe/CRmZaRXQMbr6VVh+RwT/NidP2cHDPjgotBCTE9AMhVh6SYF+REzIlgrSXenucXKDvJ6EA==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [x64]
+    os: [freebsd]
+
+  '@oxfmt/binding-linux-arm-gnueabihf@0.82.0':
+    resolution: {integrity: sha512-EYmPDP4v/5H80Sm+DmVgBS4P0Uc/I62VwEka+cqWUIHPSq2nPEXsbtwWfT7a/uOYOI/16NFB4fKMDQXDJpi9hg==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [arm]
+    os: [linux]
+
+  '@oxfmt/binding-linux-arm-musleabihf@0.82.0':
+    resolution: {integrity: sha512-rYUgpgcgRtDzYtiTBUoFa0MhesAuFHNhjI0IzRCaMtV1caIXpufRXtLpuGLjA1e/7yYajs0IV1nCd7W1612l8g==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [arm]
+    os: [linux]
+
+  '@oxfmt/binding-linux-arm64-gnu@0.82.0':
+    resolution: {integrity: sha512-iAaHj8Ci7Et5xVx5bgy//Pv0JqZYenLLfU82RxmVyWM+IpPsVw21x6j/q9jHSCfcWhaIMzwzcDQPpgy2jEz5yg==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [arm64]
+    os: [linux]
+    libc: [glibc]
+
+  '@oxfmt/binding-linux-arm64-musl@0.82.0':
+    resolution: {integrity: sha512-7ponrLdm3Zs7GACIDI4K5wn7+rOZfx7S7ZrO465rGxqo9O+9jkJdAU+Y4BcF8wXNyND2SdMB2m6g49fyou+eQw==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [arm64]
+    os: [linux]
+    libc: [musl]
+
+  '@oxfmt/binding-linux-ppc64-gnu@0.82.0':
+    resolution: {integrity: sha512-4qnpj52V4up7XOFjtWKw8ndNzq4wyZIgRq+RK/+Rsd4rF6OA85xQwzOWIHZEWheOgCBNIci0oUK8CuYcxQkPrw==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [ppc64]
+    os: [linux]
+    libc: [glibc]
+
+  '@oxfmt/binding-linux-riscv64-gnu@0.82.0':
+    resolution: {integrity: sha512-Que66l/jQdJdxoNfJzx6wAQTJsb6cPKS3uwmizSgWyxGxQauulCB6GBeRpDawUV3t1cD40ZAUT5qHZ8YIRhMsg==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [riscv64]
+    os: [linux]
+    libc: [glibc]
+
+  '@oxfmt/binding-linux-riscv64-musl@0.82.0':
+    resolution: {integrity: sha512-l23ifF8VqIfEtiIdO8h1cxlUDlI1sOSaHqH50jSKiKb8heEZlG774UalCs/PvRMiw76KbtM4hsCOEkIyihbYAA==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [riscv64]
+    os: [linux]
+    libc: [musl]
+
+  '@oxfmt/binding-linux-s390x-gnu@0.82.0':
+    resolution: {integrity: sha512-IZfgohJAgkxexV2srhQYsZPwPWpO6IuMVgouPoQWrDKmEll88pw1lNrWojw+z/EaYNzBMTNb6sy/0+xTul9g3A==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [s390x]
+    os: [linux]
+    libc: [glibc]
+
+  '@oxfmt/binding-linux-x64-gnu@0.82.0':
+    resolution: {integrity: sha512-xRJgYOBXAA3Zq+ghVlqQ2G4uZbIkR6l3uSTDv3jkkkwDQ842B9/0rbZ24H7VMqIwMoGRNaaA5s2eYwxVa0TAvA==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [x64]
+    os: [linux]
+    libc: [glibc]
+
+  '@oxfmt/binding-linux-x64-musl@0.82.0':
+    resolution: {integrity: sha512-nxTnm2gJHb8s6YgA7KpUvsB3tlkMLeEeRSb6FDjwe4X0Lu8aj95YSP3ht8M447Ubdl+FnYb9vypLj7VSVoBUbw==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [x64]
+    os: [linux]
+    libc: [musl]
+
+  '@oxfmt/binding-openharmony-arm64@0.82.0':
+    resolution: {integrity: sha512-GePqxD9JWN8OBUI44aMTo/ZRDff3seqxOuQGlktsCZrtJMynUjtUDq/xagLM2qDj9vtH+/kpGynIyPJGs0LNqg==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [arm64]
+    os: [openharmony]
+
+  '@oxfmt/binding-win32-arm64-msvc@0.82.0':
+    resolution: {integrity: sha512-fze2sI6/wCJwaH9It1GG8JKKSv0pSPgZ2ZZDbUjSIE5q/BeIjYrSgFQkx4XCUY0mlCw615bMIjx7dSvlVmVARw==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [arm64]
+    os: [win32]
+
+  '@oxfmt/binding-win32-ia32-msvc@0.82.0':
+    resolution: {integrity: sha512-DYFEtgaMCqbMylThuO8kou5iQkmz21AXvJalEtLuf8aybCml9zSwkMTgqq8hnjJaWVphly2evvEY5acS79l7Kw==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [ia32]
+    os: [win32]
+
+  '@oxfmt/binding-win32-x64-msvc@0.82.0':
+    resolution: {integrity: sha512-K3d7F9/s0e2yoRvEH8j2vE1rAUqPOpi90MdBwH0dDEDCK0Oi5BkLI2UHurhwzpXtSHKKOaJQJlUd9Emyuwq1Xg==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [x64]
+    os: [win32]
+
+  '@oxlint/binding-android-arm-eabi@1.97.0':
+    resolution: {integrity: sha512-5uklqjkask/3kyCF7I3rVFm2BcjaytqwDIjGRU1uuW3FrpC5/xrXcY5hsrT8fIfr4IihBU2JBUkVn3fGFDtSTg==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [arm]
+    os: [android]
+
+  '@oxlint/binding-android-arm64@1.97.0':
+    resolution: {integrity: sha512-ZAZk0N8smiFe/ka4JSevY+vLDMnfXktX1oPZEzQIlZf984QENwz21DXP3KJldmL9T2XSDPNsjaEuaEBt2hyYzA==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [arm64]
+    os: [android]
+
+  '@oxlint/binding-darwin-arm64@1.97.0':
+    resolution: {integrity: sha512-xXbITaaMA8H5q7TqGbPRrg1Jm03s2ziLfE5MV6QjGe2UYNxy5tn1zpfvoQmFl5qwHhK4t5jCYvOgaDFwHEwc9w==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [arm64]
+    os: [darwin]
+
+  '@oxlint/binding-darwin-x64@1.97.0':
+    resolution: {integrity: sha512-LEdjrqh78mX/uttsYCxPJ7hx5HttHuCWs5RIFlEdhChiP/ypH5ICJbF23EoMZ12Iz58qMnKk298/X9xwOP0lTw==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [x64]
+    os: [darwin]
+
+  '@oxlint/binding-freebsd-x64@1.97.0':
+    resolution: {integrity: sha512-cpoTw5SfarPBNqHo5fC/b1bF0uouSUNzoKXLilD8DEs+/B+5sbyWlRdA66dRyLodXHs41OW02QEw+g7XctAshQ==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [x64]
+    os: [freebsd]
+
+  '@oxlint/binding-linux-arm-gnueabihf@1.97.0':
+    resolution: {integrity: sha512-hG7V+JCk4n30FvNNsSMd7ROM6Tx66+zuOg/2Ip1loFuVbpWEhGQQK7ZdDFixpJhHPUIsdyJfqzZ1L28xC6eV1w==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [arm]
+    os: [linux]
+
+  '@oxlint/binding-linux-arm-musleabihf@1.97.0':
+    resolution: {integrity: sha512-xjc8QwvOeogva6+7lNXlJW5OzQfFRG7dhnzDOMehHSoIABO5MUF9resXDwKBKX4ySJSkvCTZXnI9HUc9fNYQPQ==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [arm]
+    os: [linux]
+
+  '@oxlint/binding-linux-arm64-gnu@1.97.0':
+    resolution: {integrity: sha512-Q6GnE7snPVS2fbJu7/CBpERM6kjPiWGoxhFeSGf8g3vBUEmrSmZ4nwG5inju0LTMpZTLN0djNlMFoAwob9hmMg==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [arm64]
+    os: [linux]
+    libc: [glibc]
+
+  '@oxlint/binding-linux-arm64-musl@1.97.0':
+    resolution: {integrity: sha512-gh8KZuFl+EhQ91k9mjom6fUXrr7zBw6XSf/CNLSCiHSTUUkPbnTYHOU7FxFYmdMWOi7ZjT4N9qBDIYQr2UpigA==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [arm64]
+    os: [linux]
+    libc: [musl]
+
+  '@oxlint/binding-linux-ppc64-gnu@1.97.0':
+    resolution: {integrity: sha512-55HK67esIoxOqIGqDJSAUUxLG3hgNsBiCJG8twNU0DVfTvis3EpQ93pR8ooZ5JCN24J22ln21n9sAfnQ/G4Rvw==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [ppc64]
+    os: [linux]
+    libc: [glibc]
+
+  '@oxlint/binding-linux-riscv64-gnu@1.97.0':
+    resolution: {integrity: sha512-gdMxVJVH8gXa+mhNT9SKodIkdaebCyICXGmhQ5N6Cpxu58p7i/yixjWPc/PyNub90+m8sX8XaM26BwQ1FtQU6w==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [riscv64]
+    os: [linux]
+    libc: [glibc]
+
+  '@oxlint/binding-linux-riscv64-musl@1.97.0':
+    resolution: {integrity: sha512-KaARgePY7ZlgqRkenkDH1wL0M6dkKY5UjBwjquq9600HNso0OHwjD6KoDzdAyovmFutuUUJnHbzQ/rxHcLVCUA==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [riscv64]
+    os: [linux]
+    libc: [musl]
+
+  '@oxlint/binding-linux-s390x-gnu@1.97.0':
+    resolution: {integrity: sha512-faPvpB+4Vv3n7jEO4++tiNLLNle3Z0toI/d8R69W0FC3R20+IRGI+jzuAh79ufscVYgr9rMxQGWrhzEtBXTZqA==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [s390x]
+    os: [linux]
+    libc: [glibc]
+
+  '@oxlint/binding-linux-x64-gnu@1.97.0':
+    resolution: {integrity: sha512-yVeOyVdjI0ZeV2mdbvm9SacPCN587uUaO+wNOyGiFHddobnalsW3G2RS3k6rf1BAlhiptb4UgEAywkdz9PuY6Q==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [x64]
+    os: [linux]
+    libc: [glibc]
+
+  '@oxlint/binding-linux-x64-musl@1.97.0':
+    resolution: {integrity: sha512-Xdur5WpNWCjVI4S2euHLbvVSOPtHk0sZ3ubZ8Zlolf0MUCtSfxy2PDsicsxjc4CYAHLWHj1lI2JKkfnkCgXp0A==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [x64]
+    os: [linux]
+    libc: [musl]
+
+  '@oxlint/binding-openharmony-arm64@1.97.0':
+    resolution: {integrity: sha512-dr3nwWEc/o3TstMD2alL2x7uB6N6O0G0QC0jHQdtZGl5uJZuwbg82pknODdUi7ofCdJiEaSrzf5D2p5T20CV1Q==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [arm64]
+    os: [openharmony]
+
+  '@oxlint/binding-win32-arm64-msvc@1.97.0':
+    resolution: {integrity: sha512-oBXszqxltt5PGb0DJVfOEfA+f2f7+0Vur4NRy4QWywyLRz/B6vUAx/kQr51GcjbIVS8pk+E9SqUMj44LJvz4Lw==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [arm64]
+    os: [win32]
+
+  '@oxlint/binding-win32-ia32-msvc@1.97.0':
+    resolution: {integrity: sha512-uSAHZTXDi9/PWAdXmzcChAb+3LzJmj3PVAH5BS5atfAbPl5aElUHPoSUVppNi43uhDZnfDuM4klF0aZ2RBX65A==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [ia32]
+    os: [win32]
+
+  '@oxlint/binding-win32-x64-msvc@1.97.0':
+    resolution: {integrity: sha512-zLJxu29XS+qosbfcKiwCap8tuHmSpGAWY3HYKSg60rd4xaEOucVqqlJaU6Ee60zPivahQGOHrfKxro5n5p59ww==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [x64]
+    os: [win32]
+
+  '@pandacss/cli@2.7.0':
+    resolution: {integrity: sha512-Du0UjCXyd9kGkiVT3uCka2o38oO+qvycB7bpM1nW5CO+Bey9n2a0RipslshYdecMO7bnrWwltu1oBmIB29neHw==}
+    engines: {node: '>=22'}
+    hasBin: true
+
+  '@pandacss/compiler-darwin-arm64@2.7.0':
+    resolution: {integrity: sha512-U/5IdDeXYVRj92PIabNjf4AawY1yloJsNII7YSLkLOMwIukOaR+FEAvsexRE948DcdKgjVuBkRuMEuihEHAwSg==}
+    engines: {node: '>=22'}
+    cpu: [arm64]
+    os: [darwin]
+
+  '@pandacss/compiler-darwin-x64@2.7.0':
+    resolution: {integrity: sha512-CkXNFty1L+zSiGLSD8Mv+R8n7ENg6RpmRPEPCgDW1NNxvCMoHUcKoTH466fr+UIXAdIUAD55WxQ6ULHbkhkg8w==}
+    engines: {node: '>=22'}
+    cpu: [x64]
+    os: [darwin]
+
+  '@pandacss/compiler-linux-arm64-gnu@2.7.0':
+    resolution: {integrity: sha512-Q0kOGjlvZwHKvPcXaqBiNYl4TQGS2b+Wz6/N/pqfVpNtv3kOrTXBTfgo5pVjcrqMtlngNaJbwAouVsxTkTIk1g==}
+    engines: {node: '>=22'}
+    cpu: [arm64]
+    os: [linux]
+    libc: [glibc]
+
+  '@pandacss/compiler-linux-arm64-musl@2.7.0':
+    resolution: {integrity: sha512-pmLRMByXOiX2wsKQwvMzv36Yo3MsgRK3n2W67R1+lyHuacv7H1EtU67dC6gIEjdLHF09WGNkBGlzfW2UkKvkFQ==}
+    engines: {node: '>=22'}
+    cpu: [arm64]
+    os: [linux]
+    libc: [musl]
+
+  '@pandacss/compiler-linux-x64-gnu@2.7.0':
+    resolution: {integrity: sha512-C2rXkKGv6RsUgfKiSWRMkoeQ4iwl9c0R9pQb6dwsO6Frm66LTOoeM44r8jvlpItnXHbFUM69NG0X8DkeDsInjg==}
+    engines: {node: '>=22'}
+    cpu: [x64]
+    os: [linux]
+    libc: [glibc]
+
+  '@pandacss/compiler-linux-x64-musl@2.7.0':
+    resolution: {integrity: sha512-PJn80Jm+Ehvff49aGE/poST7rahn77whRW9Tt/ddB0CPHRzd98uW2N8a09l2AO9CvLG4nXpl/uefVFB0CnWGoA==}
+    engines: {node: '>=22'}
+    cpu: [x64]
+    os: [linux]
+    libc: [musl]
+
+  '@pandacss/compiler-shared@2.7.0':
+    resolution: {integrity: sha512-xVuf9buPrE7UDcUrsqJCVUn3xZ5SNoyM7LqCdVue3UzRGt/+yhLJak+je7jLcSVgF0x40MMSVg2mElfkxFIqjw==}
+    engines: {node: '>=22'}
+
+  '@pandacss/compiler-win32-arm64-msvc@2.7.0':
+    resolution: {integrity: sha512-cmvxuQgYOrtqnr7+cxIXH6EZya480vgUewDVvDyAJpIws5zsZ0KVOla9kF6zdO8uAWhmF9aZT+JPqh2NbyLk6g==}
+    engines: {node: '>=22'}
+    cpu: [arm64]
+    os: [win32]
+
+  '@pandacss/compiler-win32-x64-msvc@2.7.0':
+    resolution: {integrity: sha512-7/WiE5yOZHvCvpF1YAbeoOZLF4fBTGQWDm4kSyHAK8/mDrZybes/saSul2LYPZQNeF1/0bjiTkjcaGvs5ky0mA==}
+    engines: {node: '>=22'}
+    cpu: [x64]
+    os: [win32]
+
+  '@pandacss/compiler@2.7.0':
+    resolution: {integrity: sha512-bB++IS9rL8ixR4qIFKXmvqRndVGvqabIpKuNSaMIUOUItvOX02n6UcXAqYNpy5j/x8dTbZ4FWbz5zh6QfDFyNw==}
+    engines: {node: '>=22'}
+
+  '@pandacss/config@2.7.0':
+    resolution: {integrity: sha512-Jc23vMdFlSHCSA3Vz95XnuHm1HPLHg1njfPQJ/akQeBog2XZJoeMStrY6XJpXJgoXFmv9u10gJi0tvsvK32cnw==}
+    engines: {node: '>=22'}
+
+  '@pandacss/dev@2.7.0':
+    resolution: {integrity: sha512-ACzT8Qf1gAitW/NPxx1m9TqDFtNbd1Lsx6uHnubE91ERvagK9nPUZc9+MYQITdW8n0WHAKf4YDwuOmJpe8z46A==}
+    engines: {node: '>=22'}
+    hasBin: true
+    peerDependencies:
+      postcss: '>=8'
+    peerDependenciesMeta:
+      postcss:
+        optional: true
+
+  '@pandacss/postcss@2.7.0':
+    resolution: {integrity: sha512-6/jnJRdJ6dkh/Y3JOQ2Yll44K/kCFNulaR8RqWLgwKXJ9LDDRh9KA3maYnCazTxZ71tAzIwyvUSPQFvlq818Fg==}
+    engines: {node: '>=22'}
+    peerDependencies:
+      postcss: '>=8'
+
+  '@pandacss/preset-base@2.7.0':
+    resolution: {integrity: sha512-Zg3X3hWLCMQu7npxTh/6VKkdZNxotfUxkV7kDEjr/3b5q6fMHNS5u/OT2cPPg4WX5d47b/n/EE/i8hujI+G/6A==}
+    engines: {node: '>=22'}
+
+  '@pandacss/preset-panda@2.7.0':
+    resolution: {integrity: sha512-X4N1TweubGOf5l7+2F28kcmZafocJ+3NmWRcXZnpg7m9MLaXxhwxNpzd7tINaAuS2zgEYhKWBBZe+4FV8WNfzw==}
+    engines: {node: '>=22'}
+
+  '@pandacss/types@2.7.0':
+    resolution: {integrity: sha512-Rgzkfel+4+FXL5YBAf/ko380Hd+Nf51ViJgpRELgn5ahpaI/XZWsVZ8jbwhGhGe4ZMAE4YpLvHYXU962YQ5F8g==}
+    engines: {node: '>=22'}
+
+  '@parcel/watcher-android-arm64@2.5.6':
+    resolution: {integrity: sha512-YQxSS34tPF/6ZG7r/Ih9xy+kP/WwediEUsqmtf0cuCV5TPPKw/PQHRhueUo6JdeFJaqV3pyjm0GdYjZotbRt/A==}
+    engines: {node: '>= 10.0.0'}
+    cpu: [arm64]
+    os: [android]
+
+  '@parcel/watcher-darwin-arm64@2.5.6':
+    resolution: {integrity: sha512-Z2ZdrnwyXvvvdtRHLmM4knydIdU9adO3D4n/0cVipF3rRiwP+3/sfzpAwA/qKFL6i1ModaabkU7IbpeMBgiVEA==}
+    engines: {node: '>= 10.0.0'}
+    cpu: [arm64]
+    os: [darwin]
+
+  '@parcel/watcher-darwin-x64@2.5.6':
+    resolution: {integrity: sha512-HgvOf3W9dhithcwOWX9uDZyn1lW9R+7tPZ4sug+NGrGIo4Rk1hAXLEbcH1TQSqxts0NYXXlOWqVpvS1SFS4fRg==}
+    engines: {node: '>= 10.0.0'}
+    cpu: [x64]
+    os: [darwin]
+
+  '@parcel/watcher-freebsd-x64@2.5.6':
+    resolution: {integrity: sha512-vJVi8yd/qzJxEKHkeemh7w3YAn6RJCtYlE4HPMoVnCpIXEzSrxErBW5SJBgKLbXU3WdIpkjBTeUNtyBVn8TRng==}
+    engines: {node: '>= 10.0.0'}
+    cpu: [x64]
+    os: [freebsd]
+
+  '@parcel/watcher-linux-arm-glibc@2.5.6':
+    resolution: {integrity: sha512-9JiYfB6h6BgV50CCfasfLf/uvOcJskMSwcdH1PHH9rvS1IrNy8zad6IUVPVUfmXr+u+Km9IxcfMLzgdOudz9EQ==}
+    engines: {node: '>= 10.0.0'}
+    cpu: [arm]
+    os: [linux]
+    libc: [glibc]
+
+  '@parcel/watcher-linux-arm-musl@2.5.6':
+    resolution: {integrity: sha512-Ve3gUCG57nuUUSyjBq/MAM0CzArtuIOxsBdQ+ftz6ho8n7s1i9E1Nmk/xmP323r2YL0SONs1EuwqBp2u1k5fxg==}
+    engines: {node: '>= 10.0.0'}
+    cpu: [arm]
+    os: [linux]
+    libc: [musl]
+
+  '@parcel/watcher-linux-arm64-glibc@2.5.6':
+    resolution: {integrity: sha512-f2g/DT3NhGPdBmMWYoxixqYr3v/UXcmLOYy16Bx0TM20Tchduwr4EaCbmxh1321TABqPGDpS8D/ggOTaljijOA==}
+    engines: {node: '>= 10.0.0'}
+    cpu: [arm64]
+    os: [linux]
+    libc: [glibc]
+
+  '@parcel/watcher-linux-arm64-musl@2.5.6':
+    resolution: {integrity: sha512-qb6naMDGlbCwdhLj6hgoVKJl2odL34z2sqkC7Z6kzir8b5W65WYDpLB6R06KabvZdgoHI/zxke4b3zR0wAbDTA==}
+    engines: {node: '>= 10.0.0'}
+    cpu: [arm64]
+    os: [linux]
+    libc: [musl]
+
+  '@parcel/watcher-linux-x64-glibc@2.5.6':
+    resolution: {integrity: sha512-kbT5wvNQlx7NaGjzPFu8nVIW1rWqV780O7ZtkjuWaPUgpv2NMFpjYERVi0UYj1msZNyCzGlaCWEtzc+exjMGbQ==}
+    engines: {node: '>= 10.0.0'}
+    cpu: [x64]
+    os: [linux]
+    libc: [glibc]
+
+  '@parcel/watcher-linux-x64-musl@2.5.6':
+    resolution: {integrity: sha512-1JRFeC+h7RdXwldHzTsmdtYR/Ku8SylLgTU/reMuqdVD7CtLwf0VR1FqeprZ0eHQkO0vqsbvFLXUmYm/uNKJBg==}
+    engines: {node: '>= 10.0.0'}
+    cpu: [x64]
+    os: [linux]
+    libc: [musl]
+
+  '@parcel/watcher-win32-arm64@2.5.6':
+    resolution: {integrity: sha512-3ukyebjc6eGlw9yRt678DxVF7rjXatWiHvTXqphZLvo7aC5NdEgFufVwjFfY51ijYEWpXbqF5jtrK275z52D4Q==}
+    engines: {node: '>= 10.0.0'}
+    cpu: [arm64]
+    os: [win32]
+
+  '@parcel/watcher-win32-ia32@2.5.6':
+    resolution: {integrity: sha512-k35yLp1ZMwwee3Ez/pxBi5cf4AoBKYXj00CZ80jUz5h8prpiaQsiRPKQMxoLstNuqe2vR4RNPEAEcjEFzhEz/g==}
+    engines: {node: '>= 10.0.0'}
+    cpu: [ia32]
+    os: [win32]
+
+  '@parcel/watcher-win32-x64@2.5.6':
+    resolution: {integrity: sha512-hbQlYcCq5dlAX9Qx+kFb0FHue6vbjlf0FrNzSKdYK2APUf7tGfGxQCk2ihEREmbR6ZMc0MVAD5RIX/41gpUzTw==}
+    engines: {node: '>= 10.0.0'}
+    cpu: [x64]
+    os: [win32]
+
+  '@parcel/watcher@2.5.6':
+    resolution: {integrity: sha512-tmmZ3lQxAe/k/+rNnXQRawJ4NjxO2hqiOLTHvWchtGZULp4RyFeh6aU4XdOYBFe2KE1oShQTv4AblOs2iOrNnQ==}
+    engines: {node: '>= 10.0.0'}
+
+  '@rolldown/binding-android-arm-eabi@1.2.7':
+    resolution: {integrity: sha512-EypzgnYCwyVY4NDHKzGmNJT5b+XaQEBniHxsMdeIQLB/tcCzZnhqrzHpZFbX9iaxx+5RiB8caATBtfvZP7zVxQ==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [arm]
+    os: [android]
+
+  '@rolldown/binding-android-arm64@1.2.7':
+    resolution: {integrity: sha512-l17HE9EweWaqJZhuUuNBN/FzM62xw+DECVnJyvMsxn8vJFAGLy5QfLDoYAcronkAN8VxKZHezDpulHDPx95vFw==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [arm64]
+    os: [android]
+
+  '@rolldown/binding-darwin-arm64@1.2.7':
+    resolution: {integrity: sha512-8ED8ELFvHXc6OCETIn4gXObPiaR6bckM/ipXtbzlPVDRMBfEGjCKgO90F9YtfdpDatVx/ZQw7aZ1vUMf/+T3Mw==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [arm64]
+    os: [darwin]
+
+  '@rolldown/binding-darwin-x64@1.2.7':
+    resolution: {integrity: sha512-/WPripjtiAIZ2tWY7ddijORT0Ujg87wxWW/qcoFVCKAWVDPhtY0xr7Dj0M3GyNGz60jGwTElhro/mkF9dT7dDQ==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [x64]
+    os: [darwin]
+
+  '@rolldown/binding-freebsd-x64@1.2.7':
+    resolution: {integrity: sha512-14DI4NcqpvbICxSnGLx3PmtDaWqRP/KGSGb6C+JLLVPeZRl6dKdHba3pGsqT3vpdTqhEYIPG0MMQ8c0xYqoJxA==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [x64]
+    os: [freebsd]
+
+  '@rolldown/binding-linux-arm-gnueabihf@1.2.7':
+    resolution: {integrity: sha512-bxrWIRvHWQvbJwi+VIie/kDJmQxcNE6xxWwZdqF/ExVAigtHkv54WTLQPb+QsZdnFy18fg7JPfWGL0RH6vwIlQ==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [arm]
+    os: [linux]
+
+  '@rolldown/binding-linux-arm64-gnu@1.2.7':
+    resolution: {integrity: sha512-toOY2BChBZyuxU7OYX6Tn389di4IzAqPTycVcci0O7FSfBqzRB3RZn+K5Is6ANf4tmgRd/K1yZTsNTXbkXsnLg==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [arm64]
+    os: [linux]
+    libc: [glibc]
+
+  '@rolldown/binding-linux-arm64-musl@1.2.7':
+    resolution: {integrity: sha512-lAIXTH/aiLRLxsTgQvfhjo4K1ydWIp00+V0voOr9beb/9ZmkUFrSIb03dXNFRgMNvkE6oGsF10ioQ6UsI+vS5Q==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [arm64]
+    os: [linux]
+    libc: [musl]
+
+  '@rolldown/binding-linux-ppc64-gnu@1.2.7':
+    resolution: {integrity: sha512-kdnwS28Pkenp/mZMRwjXXXwxQ7pIsm+bF919LUK93BOyhcLsrVKdP2p9fxpiPNPAbNuch8ypQt0pm2P2LYCAGg==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [ppc64]
+    os: [linux]
+    libc: [glibc]
+
+  '@rolldown/binding-linux-s390x-gnu@1.2.7':
+    resolution: {integrity: sha512-516OdsyLdr5E65paF3yBF55t8mfm9+gmtCsK3xI7XKXIT7EfRlHhxL8K/NR6Hu8BWSgF5+1w74lTL0+nxcc8Qw==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [s390x]
+    os: [linux]
+    libc: [glibc]
+
+  '@rolldown/binding-linux-x64-gnu@1.2.7':
+    resolution: {integrity: sha512-r8/z8n7GFaYRln3xmP1Cxy0HH/HLM0uBUPkEuSVEfKGDA89M0FsZRZJRSwe/tJjRx+fpH/gjorfhB8tmEbSFLA==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [x64]
+    os: [linux]
+    libc: [glibc]
+
+  '@rolldown/binding-linux-x64-musl@1.2.7':
+    resolution: {integrity: sha512-pAsE8iiDxUg1xBqdhrTfg45AVDVpirjz00sblEYClGNNcMnDb+e8beQgqIAw6LvauX/APvgxUnwrgun/YYGBhw==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [x64]
+    os: [linux]
+    libc: [musl]
+
+  '@rolldown/binding-openharmony-arm64@1.2.7':
+    resolution: {integrity: sha512-lTcIYmmnQQA8Or/2DatS6oSqcdLHvendjS+zLu+FwgToynWMRSmQdpM65fTANJgIS4mjbMOo5KT2lnT9SAb96w==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [arm64]
+    os: [openharmony]
+
+  '@rolldown/binding-win32-arm64-msvc@1.2.7':
+    resolution: {integrity: sha512-e3Gu3WxbNk/UqQhxqU7YIYO+9ZBvWNz3U+h/qRFosscMFzdRPbXYSaSWgSnklv2fz1TgzBTcti2z35c/7irsHw==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [arm64]
+    os: [win32]
+
+  '@rolldown/binding-win32-x64-msvc@1.2.7':
+    resolution: {integrity: sha512-W/jg5qoRSqjsEv0+dZi4e687mcHqmVuU0P4fK6qS/xjetW2Gmc1W8j//z5nAeNcC8Ttm0hV46IjcYeuVwYhuiw==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [x64]
+    os: [win32]
+
+  '@rolldown/pluginutils@1.1.2':
+    resolution: {integrity: sha512-9r1cDtD0TxNBF9lVoW3Xj29xy+K+6581w4SN++wpqCDp+PG7i6hL1iU6H3pxy0ULkApALahn4s8uvN/AsKAIWA==}
+
   '@swc/helpers@0.5.24':
     resolution: {integrity: sha512-6tcXo4kA8HgGO7AVmawB57RYi/piBPYVHVcO6dXjX+SZw8GoHmi262sp4v2Ha2kNP9Cx84qei27yT+fjS1lxgg==}
+
+  '@tybys/wasm-util@0.10.5':
+    resolution: {integrity: sha512-dOGOPxlaNV+G046mZzN+9C0dAcQZeSKcXiVaM0TYy/LM4ttTmgSBDxYfovcYI8Em3+eAbiAYpvWLOv8+ZVRJKA==}
 
   '@types/node@20.19.43':
     resolution: {integrity: sha512-6oYBAi5ikg4Pl+kGsoYtawUMBT2zZMCvPNF7pVLnHZfd1zf38DRiWn/gT01RYCdUqkv7Fhr+C9ot4/tb+2sVvA==}
@@ -511,6 +1105,250 @@ packages:
   '@types/react@19.3.3':
     resolution: {integrity: sha512-K8uWpJc4teiuOPdiP1umjeA9rGMgVPiXuoL66fcS1QlwBT1WMqY8PORmub9FadopIs+RCW6siYEs7Lpq+vDlog==}
 
+  '@zag-js/accordion@1.49.2':
+    resolution: {integrity: sha512-bq4QqAGiLdXXXfPI71TI6xfBx6XCL95qi639llLHaPMTeSwFfUGGVqUIH1Ok7NBE+YRzO7AQHOWMqycD6tXJ0Q==}
+
+  '@zag-js/anatomy@1.49.2':
+    resolution: {integrity: sha512-04g5h6hYkbrUvrYFfny5+S/y3yoD/kqpDpzdy02TrwxeRCronJyp0gKqP+Szx+vddfQhkNAlYbkXYjibmEBehQ==}
+
+  '@zag-js/angle-slider@1.49.2':
+    resolution: {integrity: sha512-Nrs6xOfdzkunxqGrMOMNbaDOjGvcHQq+IQg5JqxY1Wtb85ya4iwDBIQnnaiqjIs4KcSPy917uRIwMfyldrJ61g==}
+
+  '@zag-js/aria-hidden@1.49.2':
+    resolution: {integrity: sha512-2ukcuifnICEmFw77jfT8R8lsCv3iU0+uWAHiNI8bHzuAA4h7mOPQr/+CsQSre4/yPavf3ECAFGSghi9jl7uOzg==}
+
+  '@zag-js/async-list@1.49.2':
+    resolution: {integrity: sha512-8crOfto6pkOQkNMvAKklOzqkRc3pm7AjmVcOZdaBQta6qZ5Z4HDIMSlIe+1ahKPGkSw0eqOVMwPPM3plu2B8Hg==}
+
+  '@zag-js/auto-resize@1.49.2':
+    resolution: {integrity: sha512-2VoU4A70Jh3GUEFBSz6mCVuA9ZmIvUe5dLqLg3HIMV1sCScS7kjzyZpifqvYmGJqtawH/ddwvO0FtM7HokrUbg==}
+
+  '@zag-js/avatar@1.49.2':
+    resolution: {integrity: sha512-91sKOCSMqruBaez+DSFwSKuogdzjnQmsdsVVZKGassNWiXy7SUWYiJgZugK8tW/chOd18Okj+NhV9+JiqfoIag==}
+
+  '@zag-js/carousel@1.49.2':
+    resolution: {integrity: sha512-ofyZVgzGJTkcjDFUEK6v3cIfrp6ECLLgYvR7VPwdeJko04Bo5J1ZoRzRHM+L1VlSsCfv01e50Txy111SfJyO+Q==}
+
+  '@zag-js/cascade-select@1.49.2':
+    resolution: {integrity: sha512-yV0O71dnDpbG45AfFZWyezX06+4rckMBq7qH9qH3oo6VyNiuLOkxbfb6ywfmXkYjjESvtesEt7tvMKQN4OkEFA==}
+
+  '@zag-js/checkbox@1.49.2':
+    resolution: {integrity: sha512-kjwsMAAQEsZpHQVl9K3d7uBcS9S9Xu9fb4xXmnmA+8PcWdWxkb+n75jwsskRUYN0+E4JMpLFhisgTCSdbgdGEg==}
+
+  '@zag-js/clipboard@1.49.2':
+    resolution: {integrity: sha512-gMFgs62tGeDVVSyqUGX+O2Hqgq9FVCEHr3oM+O+bSt1fObl9ehkIorvCOzYO68XvX6/87GGRT2fot4gISuaYLA==}
+
+  '@zag-js/collapsible@1.49.2':
+    resolution: {integrity: sha512-xNEAfHbjD3wzchwxP7IWpyc/phxwL+tCbT+ZQznCSjA8yhTkOjYWYelkEq8FEPHH9gKHpVVbJmEads2UBXal5w==}
+
+  '@zag-js/collection@1.49.2':
+    resolution: {integrity: sha512-CiYrHr7vog1B6wJbcZHRAMJYVjE1Q0OXQsXsjx1DLe0MxquDczJSNyayOhKS7ILZrpstNvhz200szz+iy2YUsg==}
+
+  '@zag-js/color-picker@1.49.2':
+    resolution: {integrity: sha512-lKeNHFF4zksF6+7UT3GHd/LkZC0sPC/Y2FQkXf4b97WcJJFjdfT6/uv5qV2iMp+P1UZ0skIJFvi0bUKqrQT0ow==}
+
+  '@zag-js/color-utils@1.49.2':
+    resolution: {integrity: sha512-KSKM9TpdP0vym+oeUwr06I3wmOfOHTOCW8BL6BmyKD/5nHOp0Kv+kVDPrt9jNJf2CfqHRd2H4T0pv9XYH7x1Vg==}
+
+  '@zag-js/combobox@1.49.2':
+    resolution: {integrity: sha512-xP6bQLdCESbUuZx/Cxvt+cXFq2lJQoWxB3CU/nKcA6DbrWm+GeS4ZrSae3UxFnVChtCTUKPpyLGiKi5ZoJrtKA==}
+
+  '@zag-js/core@1.49.2':
+    resolution: {integrity: sha512-YiWtR3ySJz19+2rbrSv2txwO/kNGrRfgE2dcHfJhwuNC2IM1lBQvOyymvgeTO8/k7oRx+4gE2MgbUphZQILoFw==}
+
+  '@zag-js/date-input@1.49.2':
+    resolution: {integrity: sha512-CAFgogAmIyJXVb2lW4NKSw4fzR6VyPRG8aKbUuvtTatvvXFRKy0AohQXI28iJzEfV3I5Wlk1ksmRvqqScwSOyQ==}
+    peerDependencies:
+      '@internationalized/date': '>=3.0.0'
+
+  '@zag-js/date-picker@1.49.2':
+    resolution: {integrity: sha512-hvApuOMfh8ZjJ2ntGMcqyR6Ueh39665UcCiN02oSpfHDLIYXEadOTQJpsZ5q10Hl/ycYvW4vYddoCqBVa4VxqA==}
+    peerDependencies:
+      '@internationalized/date': '>=3.0.0'
+
+  '@zag-js/date-utils@1.49.2':
+    resolution: {integrity: sha512-Jzr5qTpdZxK+HvFTlckSvysNtYzaTwu2tqMbfRVrIAjbMk5+2FUQHxTBmGXn4BbLnluGiiYBZNvFPaY+inEA5w==}
+    peerDependencies:
+      '@internationalized/date': '>=3.0.0'
+
+  '@zag-js/dialog@1.49.2':
+    resolution: {integrity: sha512-ZsM4oWjA6s8saDL8mfedJNmDwE68+vMV4ZPKWEee63bGixWjQsamZfudOG1HeU0wiCnNXmReEA+uBloZZhmfSw==}
+
+  '@zag-js/dismissable@1.49.2':
+    resolution: {integrity: sha512-z5AC/1xpX30TCPr/MCwLtyi3z+kumaEsCGzvtkiPAXn1iPBLgglojHlnVHWdymgYNCdRR7hMk8PkaTahJgYV5w==}
+
+  '@zag-js/dom-query@1.49.2':
+    resolution: {integrity: sha512-zk/xpYcEPaHlN8egJPthBOakG9/AUuIWjIxK83Z7tmeahav1OT3mqlNtRSR/cUm6Qax4S71rumftg+cTKEQ3vA==}
+
+  '@zag-js/drawer@1.49.2':
+    resolution: {integrity: sha512-3mfUxVKedTDceKA5QqJIr5KE3xpSgOAP/BskgUgMIDV7Fet6xFQGAMyNKhvTwPbcz1u1dBeQ0x634l4tggzZIA==}
+
+  '@zag-js/editable@1.49.2':
+    resolution: {integrity: sha512-JYLKcSslniQXhp6kPF5dcN+zcyJia5dU3HmzNHLhL55Km9I+r8cBlwMWuI/mprJWPbTvpnAgaiiArMfVX4w56g==}
+
+  '@zag-js/file-upload@1.49.2':
+    resolution: {integrity: sha512-kIewzkxoii9T1NVb2Ro/IluUr5bIJH4k2LrEpkeICaEGFtraT2SLNxOv8yEqgntqhq2MM6FZE2yRnykZWKosGg==}
+
+  '@zag-js/file-utils@1.49.2':
+    resolution: {integrity: sha512-RC1bRto24Ec+Y28+AXR+eXWrk+8sc9XF6PTKk7lDnAyJl/krvztrmNO2p/8eXpQb+z+Jzm705Sazm/wPi62T1A==}
+
+  '@zag-js/floating-panel@1.49.2':
+    resolution: {integrity: sha512-n2n8tURirpcUmnYeU5g7RFBG36shmX/J1NuatoBH1e9OMAVUgqJ1R3OKSoq8CYqNmIWUKlLbi1JS3kqgFndgcg==}
+
+  '@zag-js/focus-trap@1.49.2':
+    resolution: {integrity: sha512-xJRBxKSCTEgu3+coCaOIPachLRII8MXayisiyJ4qZqU55A3U/85yLlvnjQdJKFuegVFoblRZ9RjXIzqq0elfEg==}
+
+  '@zag-js/focus-visible@1.49.2':
+    resolution: {integrity: sha512-fyucGR+npwwbS3HXbgUTMJ+Lgg3nhkBKNeTAl3eGDqPcvvjh5RefQlgDpOlIU4xXgaxPRyFjbpscttNs9Jr+Rg==}
+
+  '@zag-js/highlight-word@1.49.2':
+    resolution: {integrity: sha512-4M430h0iJmK1afxGVbws26YBAlV9CAbCVOUPPHw8uVsqVkl6fWB1m3cAMCwOXgDMJGDOjr2fyOp30EcRgS7frw==}
+
+  '@zag-js/hotkeys@1.49.2':
+    resolution: {integrity: sha512-S1rZmbqbSdVbxPj5atVXTv+88z+UtSAjzVSuV+KU/4gYJwATffthrcSLYUnTu2H6LuXo8ttGG7NFwdv6t+Hszg==}
+
+  '@zag-js/hover-card@1.49.2':
+    resolution: {integrity: sha512-apr+RmorOYi50KxbKiQs6k5fl2JxGu2ll50ih/wLfm4TXqGgGOFAIKgJrQfnOZZBKRzROGhAtGr9FysgbHUASg==}
+
+  '@zag-js/i18n-utils@1.49.2':
+    resolution: {integrity: sha512-ieiW7qNhfgVkjzzQ7/aF9Dtyz17MpOYy/tdFB0I2ihmiUrV/HpZU0RYN93X6aV59/Ncs+f3F/t6s6hznxgjYXw==}
+
+  '@zag-js/image-cropper@1.49.2':
+    resolution: {integrity: sha512-ZY8PnqCx6vT2SbeB/cxS9NLdVMvOQjCKOBZtoDJUbvqYyOvi1L8RPDvXVHsB9hQ4j7msHyXnao9KpVe+eC5K2w==}
+
+  '@zag-js/interact-outside@1.49.2':
+    resolution: {integrity: sha512-1c3zud+15CLM/thAOD46RyEdB/Vy84JRffMOiGlf6WIR7IIPk5OqxcFGNKHEZUnEorhrqGJPuOoBs6540caCQA==}
+
+  '@zag-js/json-tree-utils@1.49.2':
+    resolution: {integrity: sha512-hb4xQ1gKCV5f4banL4AyaGdlkPzHieD8BdVt37kd8dqmuU9t4S+kLE8ShOwC8OMOpULmCPKkjRHrnQgMK+eFnw==}
+
+  '@zag-js/listbox@1.49.2':
+    resolution: {integrity: sha512-47Ac8BTZgbOKoaOhfvA7AOtetrS/FIYgkHQ0nGV9X7KjXgJh+/v02nFHgPMfHRuLMhQOTDUKy+iIMyawmAtV/Q==}
+
+  '@zag-js/live-region@1.49.2':
+    resolution: {integrity: sha512-ZVVoll3rmrGWL3O/kTEVHIFdPbfDVgUJE2q4oDSGVjQ/cw9Tw+IBwHDPfT4paYOPf/uQVMVC8ge+1KssXVbkpQ==}
+
+  '@zag-js/marquee@1.49.2':
+    resolution: {integrity: sha512-Z1lw5/klWj2JJwg72yIzT0UCYsZXBE5ZrOEgImbJUw6Zo6N9ZOi024vF66eBRnTTg6gCpXwzJ1j0obdcIokm+w==}
+
+  '@zag-js/menu@1.49.2':
+    resolution: {integrity: sha512-TApHpJXePQY7SXqJzxA7PYjtx5red64pl5FR9QOCRX1RApbuz/pP6Cyzj6ruIYJYPhaWJboOUNhqzWueFO8K5A==}
+
+  '@zag-js/navigation-menu@1.49.2':
+    resolution: {integrity: sha512-VPQ+m1L4tuhU9R87b7pK7SMH1sf3jEEfVilAcXJ0X1WsUUZvsxR+Sp1s3JLyTxSrLIVAJ+0dh0WW/MOswRX+RQ==}
+
+  '@zag-js/number-input@1.49.2':
+    resolution: {integrity: sha512-6sBnOcxcPt/YZdEVJYPrxdlv3OVmWii4M/9ewWvNoz5dX2ROAG6a0heVo85SyDoXO1QCrWn8/VqryOCGHzHL4w==}
+
+  '@zag-js/pagination@1.49.2':
+    resolution: {integrity: sha512-m+PcW8wGspqrdxChRz4o4UilF+UCUcbUhRefQQY4P3s4C4hyu6Smvu/kdaECY6L0uPCEH4ZnRJTZrLPXoeSDog==}
+
+  '@zag-js/password-input@1.49.2':
+    resolution: {integrity: sha512-bBvH00H6INVE6V4OuebaLZJ7jMOwWABIo+ohWTDP1bx3Vwd811PJsSfCgs0sF4Hd2yKxIF/LCU9EixtWXKvACw==}
+
+  '@zag-js/pin-input@1.49.2':
+    resolution: {integrity: sha512-7F5naNy8dA6KkU2+4ePW9Ec2gT7ehs7833z5HGVmJOr1VtKe3ZZAujcDoFpN0JLyXqQvfBpf6AJSZz8rzUYUwQ==}
+
+  '@zag-js/popover@1.49.2':
+    resolution: {integrity: sha512-uhmrjEcAWTZOSQ48HkzGVE0kqSnQ8f/9jzIJ13b0MFUG/NCywcddhLfmRM3NyY3AnBsY9jmX4jM7lB8fKJMMPg==}
+
+  '@zag-js/popper@1.49.2':
+    resolution: {integrity: sha512-MqIRVI2TiPoRfhwwbS6x0T6q2u94LUpgN37pr6KR0BjxDOszyWc3xakMNRR01rCDiV+YueP840x962kUsBgUGQ==}
+
+  '@zag-js/presence@1.49.2':
+    resolution: {integrity: sha512-H4VjWkM2p/YZnnZVeiy4XmPcdyNSXueiR4ZFPSFDb1prceFtEtEFljc7q5zmu2yitFO3nilKQbk/rL78qVtPJQ==}
+
+  '@zag-js/progress@1.49.2':
+    resolution: {integrity: sha512-a+tmrD5StpHF7NzXChsryjBE20fXkYhdGb9Th1ttyMa8bOcIt0sVyor4M6R75S6m/e0M4sr52yyeHQ+zCFRHAQ==}
+
+  '@zag-js/qr-code@1.49.2':
+    resolution: {integrity: sha512-J3S9j8GBY7qMRqcRI7qydJalqGjREM8M38jGIxycWL3jaKY77uCeYzsa11PFlddh/azbQojqm+lOcpI+JNynaA==}
+
+  '@zag-js/radio-group@1.49.2':
+    resolution: {integrity: sha512-PmcKx1RrWYjCqR+unG2xCQuIljX87yU/cRInSgZZOdRkDLpnFW9pOZC19wFzFfEIIRvoASiKcVcxGP0XIEVd4Q==}
+
+  '@zag-js/rating-group@1.49.2':
+    resolution: {integrity: sha512-Y/dIWxyFF3EvRPuuk+M3tW4/7tdC4JTC4NywArUHfVL5fu6hezyh2GCbiuVv5jBVvSUKk7KkQzAdz1xTLfUXCg==}
+
+  '@zag-js/react@1.49.2':
+    resolution: {integrity: sha512-Sjs8sew4O56R32ppR8fcbnhPvF590a0alIggEw5+2K78tWfVfl5wHR1WUodHwqboRU7edqC3tBvyrUGp3/CE/g==}
+    peerDependencies:
+      react: '>=18.0.0'
+      react-dom: '>=18.0.0'
+
+  '@zag-js/rect-utils@1.49.2':
+    resolution: {integrity: sha512-DqK6siRG9A5nQd+bmnj+EiLG/Nsg+9JCulOa7F0snt1FjfGeLmtHxER9CgowdTT46/Pz7LxmeHBvj8JfnlTxXg==}
+
+  '@zag-js/remove-scroll@1.49.2':
+    resolution: {integrity: sha512-7kPklsL8qriQ4Bt/VZpHJfIS98WsjrkSrWAyTc8gEdtf/CPVD8x1a3KOxx4iu/zJrypq6QcNUKnHnYUzagXmdg==}
+
+  '@zag-js/scroll-area@1.49.2':
+    resolution: {integrity: sha512-KP6TIznG1svFuOEa7pw+eZGhF/3M/u3PrxMbO0WJWwOnaKuc6wMHCgQ1Ws+GKIanHssfEqi//l+aFissKoaI0g==}
+
+  '@zag-js/scroll-snap@1.49.2':
+    resolution: {integrity: sha512-X5VFC6O+CBcW2u6tZj9r+83gf5zbOHj4wqSyc1jCpe46myWeXRPFkEIYsjGFcBS2UKmkNXO9YT2p2zP7QK/kXg==}
+
+  '@zag-js/select@1.49.2':
+    resolution: {integrity: sha512-Ue0sP1nOF6iJm3CGWpP4bXM0QopgmaqmqtnhwKeypSzSPJE4ejrrtf4e/4S35FvZD5Kg5lINMsHMTu+jFT2hFQ==}
+
+  '@zag-js/signature-pad@1.49.2':
+    resolution: {integrity: sha512-lN0qsCyB5PhB+FpHqS3jHEwW3SUDL6ApvhQmmuIUU5EyOV3eeOyCpkel00wzVRPXEuLi46yEvKKZwRf7qY14pw==}
+
+  '@zag-js/slider@1.49.2':
+    resolution: {integrity: sha512-6nteNAF29CX587Osw7/3Nq1mBX7+Vpncy5AeESdgxg0MAVT3iDXS3FUH+4EbXOdyDU7bknnWPVjAbbTCzQMbfg==}
+
+  '@zag-js/splitter@1.49.2':
+    resolution: {integrity: sha512-ZGcv117ZSrd6o1n1Ac5ER2QKYMfGBS19ce6yRim7fnIDZ0ZDvz/6qLjRNdERq5Ret5E6ImMjjlZvYB+UZgTkaw==}
+
+  '@zag-js/steps@1.49.2':
+    resolution: {integrity: sha512-5ZSdVLHgC0kaZj/XFYtIIop7Kfk/n0c8hG1lnyrFOskm9TMZdyHYHTlD/R6im7hKY9dkISEHdZYMBOh+6rxV5Q==}
+
+  '@zag-js/store@1.49.2':
+    resolution: {integrity: sha512-7dO1Xd09kgX+OXUSxIZgpVGOGDVwe3Lx+4I49rwd4CLvZbGqe4DINE4fDEMkIS0Uk+taoxue3N1y0PkJWD0Vww==}
+
+  '@zag-js/switch@1.49.2':
+    resolution: {integrity: sha512-+AC6wM4ufQ+V52cV09XGejw3wcwQv+8N74a8QHCDdEPkp4SBZXcnFpPMzPzPffxlnt9hOJ+XODi4Yl5F7oQR5Q==}
+
+  '@zag-js/tabs@1.49.2':
+    resolution: {integrity: sha512-saUSlPTlwgJJyG7NYSNFrt3A4fuLoqmgu1qcXU/XoWdO7A3AR+nFvF6oPyBPKA9iin3xfytnunc68SajZt8zaQ==}
+
+  '@zag-js/tags-input@1.49.2':
+    resolution: {integrity: sha512-CcgJkW3E67uCAsJzbHcM8TrsT0PfPU/C1XaN3O4/2wiu82OKShZhoysnxChHCUFCLdTsbBbf2IxNrRlCuumK3w==}
+
+  '@zag-js/timer@1.49.2':
+    resolution: {integrity: sha512-0umtUC+0a7UIi/BvIQurSozS66EfSfr75yYjCpeASXSMrWVfnbwlxR5gI5d9rj232rClr7LcXav25dcBVr1EGA==}
+
+  '@zag-js/toast@1.49.2':
+    resolution: {integrity: sha512-T0ecvfeiSN+iYhoZYzlwZtWNe2kQ1ieYJAdxxlos0muIALO2CqEv9xZsfsFMC9M5fVWBPVhQ/YPJCpDc+HJXQA==}
+
+  '@zag-js/toc@1.49.2':
+    resolution: {integrity: sha512-1u6HeDAnzva+BNVeqcZHW/phla9H3b5dPKVdy9yLjwIRGbPWdt5cBr/IiIs+GvCcP+3FCrf6QnG0WhgQqXiffQ==}
+
+  '@zag-js/toggle-group@1.49.2':
+    resolution: {integrity: sha512-b4lyTtPpdduRwcpro+jKpUC9cTCEOoWrSB2JHTpIBsSnNbGd3qy4RBuN6mD4NdILbS9rboxoZQL3KKxvz3cu6Q==}
+
+  '@zag-js/toggle@1.49.2':
+    resolution: {integrity: sha512-cAVeOlqJAeaT14+to5DL4VD4uH5vfd6kUFZIUOe2Xzck5dpqWOs61R+b/58Cp2HO2mLjbqEYEI721A6YI+a6NQ==}
+
+  '@zag-js/tooltip@1.49.2':
+    resolution: {integrity: sha512-GoZ+3t+1+YRdVK5GTpAUwB0TacCztPrsnrxpVOW39ULWovk9JyFOHk0rJIXs6Loz2flMwHq0x4fXhmgtTd3KEQ==}
+
+  '@zag-js/tour@1.49.2':
+    resolution: {integrity: sha512-tDVy/qrDlvtpF7d0tteHA1A4n/a5G3UyZbm2TJWHw5quRUjcgU4Eu9lbv9vSDYQpHZULd42N76CiYX6bJeLe4Q==}
+
+  '@zag-js/tree-view@1.49.2':
+    resolution: {integrity: sha512-2VVnKk2moSXOX6Mtd8b4o+DNOPPDEtfCxBeX2p7h3IRAHRCF3xPDaFOZTEihwijtaIlmKnAWTHufNKXdll7S0A==}
+
+  '@zag-js/types@1.49.2':
+    resolution: {integrity: sha512-GaoYo1DjxHpf5VFM0Suh3t1g+ZQ7a8lV94lm+syg4KLyDMPD4npPYTIRV6EIeLJKG4lVOniY44f+th5NDu8EYQ==}
+
+  '@zag-js/utils@1.49.2':
+    resolution: {integrity: sha512-+1jluFi5Ubl6/293Ec0WPgiT/TP1WA2rnKl/iBHrYWsOAnGTRNjPVH+B9QEf90+oc7dmBQANCvpFWISXz03JfQ==}
+
+  ansi-regex@6.6.0:
+    resolution: {integrity: sha512-XZ5apbzreCbXSKwPjJstu8R0zOi247w3XYwWxtwBXgpZrCyc1Ka7p9/xY0A9/diMewmHbEKz+FIraWaEWjlN5g==}
+    engines: {node: '>=12'}
+
   baseline-browser-mapping@2.11.44:
     resolution: {integrity: sha512-PLpJYAY52EQ4M5wQLvf3P4xUN5YkMKgvSj4blxNwUphH7AqgHzXSscLg1xGVHJp0Q7bWAONvTQ8NjUo3R5ERIw==}
     engines: {node: '>=6.0.0'}
@@ -518,6 +1356,9 @@ packages:
 
   caniuse-lite@1.0.30001832:
     resolution: {integrity: sha512-0KbDOsXFf/+Ix/qEevRwpAiXFlsOzDcLU0dJsM9uc8G4q+6lzuJ60mz0qZoRPmdXD4lrd6Vl5iC1fn1zw8Qgvw==}
+
+  citty@0.2.2:
+    resolution: {integrity: sha512-+6vJA3L98yv+IdfKGZHBNiGW5KHn22e/JwID0Strsz8h4S/csAu/OuICwxrg44k5MRiZHWIo8XXuJgQTriRP4w==}
 
   client-only@0.0.1:
     resolution: {integrity: sha512-IV3Ou0jSMzZrd3pZ48nLkT9DA7Ag1pnPzaiQhpW7c3RbcqqzvzzVu+L8gfqMp/8IM2MQtSiqaCxrrcfu8I8rMA==}
@@ -528,6 +1369,42 @@ packages:
   detect-libc@2.1.2:
     resolution: {integrity: sha512-Btj2BOOO83o3WyH59e8MgXsxEQVcarkUOpEYrubB0urwnN10yQ364rsiByU11nZlqWYZm05i/of7io4mzihBtQ==}
     engines: {node: '>=8'}
+
+  emoji-regex@10.6.0:
+    resolution: {integrity: sha512-toUI84YS5YmxW219erniWD0CIVOo46xGKColeNQRgOzDorgBi1v4D71/OFzgD9GO2UGKIv1C3Sp8DAn0+j5w7A==}
+
+  fast-string-truncated-width@3.0.3:
+    resolution: {integrity: sha512-0jjjIEL6+0jag3l2XWWizO64/aZVtpiGE3t0Zgqxv0DPuxiMjvB3M24fCyhZUO4KomJQPj3LTSUnDP3GpdwC0g==}
+
+  fast-string-width@3.0.2:
+    resolution: {integrity: sha512-gX8LrtNEI5hq8DVUfRQMbr5lpaS4nMIWV+7XEbXk2b8kiQIizgnlr12B4dA3ZEx3308ze0O4Q1R+cHts8kyUJg==}
+
+  fast-wrap-ansi@0.2.4:
+    resolution: {integrity: sha512-JOeD2reFcbgF7Qz7OXH6wZ+BQUGGJYvMBjYl6wGJHhAe2sLahOawXXMYdoV37pGZnjp/RY5d5XFijOgO20CWMw==}
+
+  fflate@0.8.3:
+    resolution: {integrity: sha512-tbZNuJrLwGUp3zshBtdy4W+ORxZuIh8a5ilyIEQDC5rY1f3U20JMry0Ll3WBzU58EZKsEuJFXhb5gwv8CsPvgA==}
+
+  get-east-asian-width@1.7.0:
+    resolution: {integrity: sha512-XjH1AECxf0giL2V1aU8vKyRR2ppRUb5c0EvT7zuJTokQ74bNo52zOtghqdWIqrhUD79fo3x0WfKZdOqxF6LG1Q==}
+    engines: {node: '>=18'}
+
+  get-tsconfig@4.14.7:
+    resolution: {integrity: sha512-uT5DTS9DxGH3MRSl+tqgUAeHHOG9eiJQQS6U3fWoP3W2o3qeo8EZTGXVy97+/0RGZTykasxCr2coaVs/vGsujA==}
+
+  is-extglob@2.1.1:
+    resolution: {integrity: sha512-SbKbANkN603Vi4jEZv49LeVJMn4yGwsbzZworEoyEiutsN3nJYdbO36zfhGJ6QEDpOZIFkDtnq5JRxmvl3jsoQ==}
+    engines: {node: '>=0.10.0'}
+
+  is-glob@4.0.3:
+    resolution: {integrity: sha512-xelSayHH36ZgE7ZWhli7pW34hNbNl8Ojv5KVmkJD4hBdD3th8Tfk9vYasLM+mXWOZhFkgZfxhLSnrwRr4elSSg==}
+    engines: {node: '>=0.10.0'}
+
+  javascript-stringify@2.1.0:
+    resolution: {integrity: sha512-JVAfqNPTvNq3sB/VHQJAFxN/sPgKnsKrCwyRt15zwNCdrMMJDdcEOdubuy+DuJYYdm0ox1J4uzEuYKkN+9yhVg==}
+
+  microdiff@1.5.0:
+    resolution: {integrity: sha512-Drq+/THMvDdzRYrK0oxJmOKiC24ayUV8ahrt8l3oRK51PWt6gdtrIGrlIH3pT/lFh1z93FbAcidtsHcWbnRz8Q==}
 
   nanoid@3.3.20:
     resolution: {integrity: sha512-uKdg2G3GNCKQn9byYOpxbGqrT2fGO5KRt5J/8b3pok8rT6qxGWF6hxMyJiEYtAf+FVyYuD9hRaDqX5uPFYJ4ZQ==}
@@ -555,12 +1432,57 @@ packages:
       sass:
         optional: true
 
+  node-addon-api@7.1.1:
+    resolution: {integrity: sha512-5m3bsyrjFWE1xf7nz7YXdN4udnVtXK6/Yfgn5qnahL6bCkf2yKt4k3nuTKAtT4r3IG8JNR2ncsIMdZuAzJjHQQ==}
+
+  oxfmt@0.82.0:
+    resolution: {integrity: sha512-eiQrzNIwQd5Ew2UT6MX1a5vIYYocIlXv2w0eNooVMWaD0+DoeR7l4SflissRIMx8mNjHBlPi+xDBf6nAKJxYQw==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    hasBin: true
+    peerDependencies:
+      '@astrojs/compiler-rs': ^0.5.0
+      svelte: ^5.0.0
+      vite-plus: '*'
+    peerDependenciesMeta:
+      '@astrojs/compiler-rs':
+        optional: true
+      svelte:
+        optional: true
+      vite-plus:
+        optional: true
+
+  oxlint@1.97.0:
+    resolution: {integrity: sha512-0BSyNQtxjPxmp1e+suEfyKdNtT6b8oaMyeQy1kf1dO4slkJq2JOgdKsLGXBTZRtTtjXKhC6rEkkd731+6u4law==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    hasBin: true
+    peerDependencies:
+      oxlint-tsgolint: '>=7.0.2008'
+      vite-plus: '*'
+    peerDependenciesMeta:
+      oxlint-tsgolint:
+        optional: true
+      vite-plus:
+        optional: true
+
+  perfect-freehand@1.2.3:
+    resolution: {integrity: sha512-bHZSfqDHGNlPpgH2yxXgPHlQSPpEbo+qg7li0M78J9vNAi2yjwLeA4x79BEQhX44lEWpCLSFCeRZwpw0niiXPA==}
+
   picocolors@1.1.1:
     resolution: {integrity: sha512-xceH2snhtb5M9liqDsmEw56le376mTZkEX/jEb/RxNFyegNul7eNslCXP9FDj/Lcu0X8KEyMceP2ntpaHrDEVA==}
+
+  picomatch@4.0.7:
+    resolution: {integrity: sha512-qcJu88Q2IWqJsDD529JKMdwGm/dvInW4HvQnRwiH9JtihJvzGOscDtHE3x1pBKeUOTysQ8kVmLnJ2kJu7yhcGA==}
+    engines: {node: '>=12'}
 
   postcss@8.5.23:
     resolution: {integrity: sha512-g50586zr4bZmwFiTlflMu8E0bDTb5I5gertgwAKmsdUlTQIhZtunzUlD1WSzwcVWPoAVpsrA6vlfCD7oXvRwgg==}
     engines: {node: ^10 || ^12 || >=14}
+
+  proxy-compare@3.0.1:
+    resolution: {integrity: sha512-V9plBAt3qjMlS1+nC8771KNf6oJ12gExvaxnNzN/9yVRLdTv/lc+oJlnSzrdYDAvBfTStPCoiaCOTmTs0adv7Q==}
+
+  proxy-memoize@3.0.1:
+    resolution: {integrity: sha512-VDdG/VYtOgdGkWJx7y0o7p+zArSf2383Isci8C+BP3YXgMYDoPd3cCBjw0JdWb6YBb9sFiOPbAADDVTPJnh+9g==}
 
   react-dom@19.3.1:
     resolution: {integrity: sha512-Y0bARz53lhEC1NMCASs0/j+faB/zqt3R8hpvg1e8+61ZVJ4UL0UdC4cBbXfZMcIuhrfgeILTLe+ZeBCavQPtKQ==}
@@ -570,6 +1492,14 @@ packages:
   react@19.3.1:
     resolution: {integrity: sha512-QNhWdt7nrgVWWQG58QuGsAR3jv3Hbe4mb4vz7w2csnHavciZJgda1CPNaldF6eVxv90ud3jUXpKlHL69gO38yw==}
     engines: {node: '>=0.10.0'}
+
+  resolve-pkg-maps@1.0.0:
+    resolution: {integrity: sha512-seS2Tj26TBVOC2NIc2rOe2y2ZO7efxITtLZcGSOnHHNOQ7CkiUBfw0Iw2ck6xkIhPwLhKNLS8BO+hEpngQlqzw==}
+
+  rolldown@1.2.7:
+    resolution: {integrity: sha512-g0EtLvBjTUB7jhyV0S/TCup3v/XSVl45vUIGbOGU4QPiyjTenCe4mKuFvW9fEgYmS2Fo42AUssRmNuMziXdrig==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    hasBin: true
 
   scheduler@0.28.0:
     resolution: {integrity: sha512-juorfCmIkIw8tT+p5BXSm6PJjQF/ycEYmKyzURCIt/RaZIhL+PulbQ9Yu2z1HdOJDdqDTlxA1+xKBmHXJsczAw==}
@@ -588,9 +1518,20 @@ packages:
       '@types/node':
         optional: true
 
+  sisteransi@1.0.5:
+    resolution: {integrity: sha512-bLGGlR1QxBcynn2d5YmDX4MGjlZvy2MRBDRNHLJ8VI6l6+9FUiyTFNJ0IveOSP0bcXgVDPRcfGqA0pjaqUpfVg==}
+
   source-map-js@1.3.0:
     resolution: {integrity: sha512-pdUVfIWcK0kCgK831ibqkZDcL7I9zljjOu0TQFnA+fiQ6y1CYqYB7RkTOHHO45FGMg5P/Mvk/+4ToQ7gAYAL5Q==}
     engines: {node: '>=6.0.0'}
+
+  string-width@7.2.0:
+    resolution: {integrity: sha512-tsaTIkKW9b4N+AEj+SVA+WhJzV7/zMhcSu78mLKWSk7cXMOSHsBKFWUs0fWwq8QyK3MgJBQRX6Gbi4kYbdvGkQ==}
+    engines: {node: '>=18'}
+
+  strip-ansi@7.2.0:
+    resolution: {integrity: sha512-yDPMNjp4WyfYBkHnjIRLfca1i6KMyGCtsVgoKe/z1+6vukgaENdgGBZt+ZmKPc4gavvEZ5OgHfHdrazhgNyG7w==}
+    engines: {node: '>=12'}
 
   styled-jsx@5.1.6:
     resolution: {integrity: sha512-qSVyDTeMotdvQYoHWLNGwRFJHC+i+ZvdBRYosOFgC+Wg1vx4frN2/RG/NA7SYqqvKNLf39P2LSRA2pu6n0XYZA==}
@@ -605,6 +1546,10 @@ packages:
       babel-plugin-macros:
         optional: true
 
+  tinypool@2.2.0:
+    resolution: {integrity: sha512-jBrmx4lYmaC9k/mgPbylxs7kBUxHtD8256up+HjLaDFfXScKJQyil+SWXSvhAtT7XHo+yTVlpB81PGmHP8oLSQ==}
+    engines: {node: ^20.0.0 || >=22.0.0}
+
   tslib@2.9.1:
     resolution: {integrity: sha512-a4Ux9VKuIMHsOS7ENbEq6hK2ZGYIT27Rtl0E4eD9KqwxhKiQeMZE/9xb3IdYwWaSOyIBQLExhQgXDTYoiCxnWA==}
 
@@ -616,12 +1561,120 @@ packages:
   undici-types@6.21.0:
     resolution: {integrity: sha512-iwDZqg0QAGrg9Rav5H4n0M64c3mkR59cJ6wQp+7C4nI0gsmExaedaYLNO44eT4AtBBwjbTiGPMlt2Md0T9H9JQ==}
 
+  uqr@0.1.3:
+    resolution: {integrity: sha512-0rjE8iEJe4YmT9TOhwsZtqCMRLc5DXZUI2UEYUUg63ikBkqqE5EYWaI0etFe/5KUcmcYwLih2RND1kq+hrUJXA==}
+
 snapshots:
+
+  '@ark-ui/react@5.40.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+    dependencies:
+      '@internationalized/date': 3.12.4
+      '@zag-js/accordion': 1.49.2
+      '@zag-js/anatomy': 1.49.2
+      '@zag-js/angle-slider': 1.49.2
+      '@zag-js/async-list': 1.49.2
+      '@zag-js/auto-resize': 1.49.2
+      '@zag-js/avatar': 1.49.2
+      '@zag-js/carousel': 1.49.2
+      '@zag-js/cascade-select': 1.49.2
+      '@zag-js/checkbox': 1.49.2
+      '@zag-js/clipboard': 1.49.2
+      '@zag-js/collapsible': 1.49.2
+      '@zag-js/collection': 1.49.2
+      '@zag-js/color-picker': 1.49.2
+      '@zag-js/color-utils': 1.49.2
+      '@zag-js/combobox': 1.49.2
+      '@zag-js/core': 1.49.2
+      '@zag-js/date-input': 1.49.2(@internationalized/date@3.12.4)
+      '@zag-js/date-picker': 1.49.2(@internationalized/date@3.12.4)
+      '@zag-js/date-utils': 1.49.2(@internationalized/date@3.12.4)
+      '@zag-js/dialog': 1.49.2
+      '@zag-js/dom-query': 1.49.2
+      '@zag-js/drawer': 1.49.2
+      '@zag-js/editable': 1.49.2
+      '@zag-js/file-upload': 1.49.2
+      '@zag-js/file-utils': 1.49.2
+      '@zag-js/floating-panel': 1.49.2
+      '@zag-js/focus-trap': 1.49.2
+      '@zag-js/focus-visible': 1.49.2
+      '@zag-js/highlight-word': 1.49.2
+      '@zag-js/hotkeys': 1.49.2
+      '@zag-js/hover-card': 1.49.2
+      '@zag-js/i18n-utils': 1.49.2
+      '@zag-js/image-cropper': 1.49.2
+      '@zag-js/json-tree-utils': 1.49.2
+      '@zag-js/listbox': 1.49.2
+      '@zag-js/marquee': 1.49.2
+      '@zag-js/menu': 1.49.2
+      '@zag-js/navigation-menu': 1.49.2
+      '@zag-js/number-input': 1.49.2
+      '@zag-js/pagination': 1.49.2
+      '@zag-js/password-input': 1.49.2
+      '@zag-js/pin-input': 1.49.2
+      '@zag-js/popover': 1.49.2
+      '@zag-js/presence': 1.49.2
+      '@zag-js/progress': 1.49.2
+      '@zag-js/qr-code': 1.49.2
+      '@zag-js/radio-group': 1.49.2
+      '@zag-js/rating-group': 1.49.2
+      '@zag-js/react': 1.49.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@zag-js/scroll-area': 1.49.2
+      '@zag-js/select': 1.49.2
+      '@zag-js/signature-pad': 1.49.2
+      '@zag-js/slider': 1.49.2
+      '@zag-js/splitter': 1.49.2
+      '@zag-js/steps': 1.49.2
+      '@zag-js/switch': 1.49.2
+      '@zag-js/tabs': 1.49.2
+      '@zag-js/tags-input': 1.49.2
+      '@zag-js/timer': 1.49.2
+      '@zag-js/toast': 1.49.2
+      '@zag-js/toc': 1.49.2
+      '@zag-js/toggle': 1.49.2
+      '@zag-js/toggle-group': 1.49.2
+      '@zag-js/tooltip': 1.49.2
+      '@zag-js/tour': 1.49.2
+      '@zag-js/tree-view': 1.49.2
+      '@zag-js/types': 1.49.2
+      '@zag-js/utils': 1.49.2
+      react: 19.3.1
+      react-dom: 19.3.1(react@19.3.1)
+
+  '@clack/core@1.4.3':
+    dependencies:
+      fast-wrap-ansi: 0.2.4
+      sisteransi: 1.0.5
+
+  '@clack/prompts@1.7.0':
+    dependencies:
+      '@clack/core': 1.4.3
+      fast-string-width: 3.0.2
+      fast-wrap-ansi: 0.2.4
+      sisteransi: 1.0.5
+
+  '@emnapi/core@1.11.3':
+    dependencies:
+      '@emnapi/wasi-threads': 1.2.3
+      tslib: 2.9.1
 
   '@emnapi/runtime@1.11.3':
     dependencies:
       tslib: 2.9.1
-    optional: true
+
+  '@emnapi/wasi-threads@1.2.3':
+    dependencies:
+      tslib: 2.9.1
+
+  '@floating-ui/core@1.8.0':
+    dependencies:
+      '@floating-ui/utils': 0.2.12
+
+  '@floating-ui/dom@1.8.0':
+    dependencies:
+      '@floating-ui/core': 1.8.0
+      '@floating-ui/utils': 0.2.12
+
+  '@floating-ui/utils@0.2.12': {}
 
   '@img/colour@1.1.0':
     optional: true
@@ -730,6 +1783,20 @@ snapshots:
   '@img/sharp-win32-x64@0.35.6':
     optional: true
 
+  '@internationalized/date@3.12.4':
+    dependencies:
+      '@swc/helpers': 0.5.24
+
+  '@internationalized/number@3.6.10':
+    dependencies:
+      '@swc/helpers': 0.5.24
+
+  '@napi-rs/wasm-runtime@1.3.0(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)':
+    dependencies:
+      '@emnapi/core': 1.11.3
+      '@emnapi/runtime': 1.11.3
+      '@tybys/wasm-util': 0.10.5
+
   '@next/env@16.5.1': {}
 
   '@next/safe-image-optimization-darwin-arm64@0.0.5':
@@ -803,7 +1870,338 @@ snapshots:
   '@next/swc-win32-x64-msvc@16.5.1':
     optional: true
 
+  '@oxc-project/types@0.148.0': {}
+
+  '@oxfmt/binding-android-arm-eabi@0.82.0':
+    optional: true
+
+  '@oxfmt/binding-android-arm64@0.82.0':
+    optional: true
+
+  '@oxfmt/binding-darwin-arm64@0.82.0':
+    optional: true
+
+  '@oxfmt/binding-darwin-x64@0.82.0':
+    optional: true
+
+  '@oxfmt/binding-freebsd-x64@0.82.0':
+    optional: true
+
+  '@oxfmt/binding-linux-arm-gnueabihf@0.82.0':
+    optional: true
+
+  '@oxfmt/binding-linux-arm-musleabihf@0.82.0':
+    optional: true
+
+  '@oxfmt/binding-linux-arm64-gnu@0.82.0':
+    optional: true
+
+  '@oxfmt/binding-linux-arm64-musl@0.82.0':
+    optional: true
+
+  '@oxfmt/binding-linux-ppc64-gnu@0.82.0':
+    optional: true
+
+  '@oxfmt/binding-linux-riscv64-gnu@0.82.0':
+    optional: true
+
+  '@oxfmt/binding-linux-riscv64-musl@0.82.0':
+    optional: true
+
+  '@oxfmt/binding-linux-s390x-gnu@0.82.0':
+    optional: true
+
+  '@oxfmt/binding-linux-x64-gnu@0.82.0':
+    optional: true
+
+  '@oxfmt/binding-linux-x64-musl@0.82.0':
+    optional: true
+
+  '@oxfmt/binding-openharmony-arm64@0.82.0':
+    optional: true
+
+  '@oxfmt/binding-win32-arm64-msvc@0.82.0':
+    optional: true
+
+  '@oxfmt/binding-win32-ia32-msvc@0.82.0':
+    optional: true
+
+  '@oxfmt/binding-win32-x64-msvc@0.82.0':
+    optional: true
+
+  '@oxlint/binding-android-arm-eabi@1.97.0':
+    optional: true
+
+  '@oxlint/binding-android-arm64@1.97.0':
+    optional: true
+
+  '@oxlint/binding-darwin-arm64@1.97.0':
+    optional: true
+
+  '@oxlint/binding-darwin-x64@1.97.0':
+    optional: true
+
+  '@oxlint/binding-freebsd-x64@1.97.0':
+    optional: true
+
+  '@oxlint/binding-linux-arm-gnueabihf@1.97.0':
+    optional: true
+
+  '@oxlint/binding-linux-arm-musleabihf@1.97.0':
+    optional: true
+
+  '@oxlint/binding-linux-arm64-gnu@1.97.0':
+    optional: true
+
+  '@oxlint/binding-linux-arm64-musl@1.97.0':
+    optional: true
+
+  '@oxlint/binding-linux-ppc64-gnu@1.97.0':
+    optional: true
+
+  '@oxlint/binding-linux-riscv64-gnu@1.97.0':
+    optional: true
+
+  '@oxlint/binding-linux-riscv64-musl@1.97.0':
+    optional: true
+
+  '@oxlint/binding-linux-s390x-gnu@1.97.0':
+    optional: true
+
+  '@oxlint/binding-linux-x64-gnu@1.97.0':
+    optional: true
+
+  '@oxlint/binding-linux-x64-musl@1.97.0':
+    optional: true
+
+  '@oxlint/binding-openharmony-arm64@1.97.0':
+    optional: true
+
+  '@oxlint/binding-win32-arm64-msvc@1.97.0':
+    optional: true
+
+  '@oxlint/binding-win32-ia32-msvc@1.97.0':
+    optional: true
+
+  '@oxlint/binding-win32-x64-msvc@1.97.0':
+    optional: true
+
+  '@pandacss/cli@2.7.0(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)':
+    dependencies:
+      '@clack/prompts': 1.7.0
+      '@pandacss/compiler': 2.7.0(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)
+      '@pandacss/compiler-shared': 2.7.0
+      '@pandacss/config': 2.7.0
+      '@pandacss/types': 2.7.0
+      '@parcel/watcher': 2.5.6
+      citty: 0.2.2
+      fflate: 0.8.3
+      picocolors: 1.1.1
+      string-width: 7.2.0
+    transitivePeerDependencies:
+      - '@emnapi/core'
+      - '@emnapi/runtime'
+
+  '@pandacss/compiler-darwin-arm64@2.7.0':
+    optional: true
+
+  '@pandacss/compiler-darwin-x64@2.7.0':
+    optional: true
+
+  '@pandacss/compiler-linux-arm64-gnu@2.7.0':
+    optional: true
+
+  '@pandacss/compiler-linux-arm64-musl@2.7.0':
+    optional: true
+
+  '@pandacss/compiler-linux-x64-gnu@2.7.0':
+    optional: true
+
+  '@pandacss/compiler-linux-x64-musl@2.7.0':
+    optional: true
+
+  '@pandacss/compiler-shared@2.7.0':
+    dependencies:
+      '@pandacss/types': 2.7.0
+
+  '@pandacss/compiler-win32-arm64-msvc@2.7.0':
+    optional: true
+
+  '@pandacss/compiler-win32-x64-msvc@2.7.0':
+    optional: true
+
+  '@pandacss/compiler@2.7.0(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)':
+    dependencies:
+      '@napi-rs/wasm-runtime': 1.3.0(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)
+      '@pandacss/compiler-shared': 2.7.0
+      '@pandacss/config': 2.7.0
+      '@pandacss/types': 2.7.0
+    optionalDependencies:
+      '@pandacss/compiler-darwin-arm64': 2.7.0
+      '@pandacss/compiler-darwin-x64': 2.7.0
+      '@pandacss/compiler-linux-arm64-gnu': 2.7.0
+      '@pandacss/compiler-linux-arm64-musl': 2.7.0
+      '@pandacss/compiler-linux-x64-gnu': 2.7.0
+      '@pandacss/compiler-linux-x64-musl': 2.7.0
+      '@pandacss/compiler-win32-arm64-msvc': 2.7.0
+      '@pandacss/compiler-win32-x64-msvc': 2.7.0
+    transitivePeerDependencies:
+      - '@emnapi/core'
+      - '@emnapi/runtime'
+
+  '@pandacss/config@2.7.0':
+    dependencies:
+      '@pandacss/compiler-shared': 2.7.0
+      '@pandacss/types': 2.7.0
+      get-tsconfig: 4.14.7
+      javascript-stringify: 2.1.0
+      microdiff: 1.5.0
+      rolldown: 1.2.7
+
+  '@pandacss/dev@2.7.0(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)(postcss@8.5.23)':
+    dependencies:
+      '@pandacss/cli': 2.7.0(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)
+      '@pandacss/compiler': 2.7.0(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)
+      '@pandacss/config': 2.7.0
+      '@pandacss/postcss': 2.7.0(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)(postcss@8.5.23)
+      '@pandacss/types': 2.7.0
+    optionalDependencies:
+      postcss: 8.5.23
+    transitivePeerDependencies:
+      - '@emnapi/core'
+      - '@emnapi/runtime'
+
+  '@pandacss/postcss@2.7.0(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)(postcss@8.5.23)':
+    dependencies:
+      '@pandacss/compiler': 2.7.0(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)
+      '@pandacss/compiler-shared': 2.7.0
+      postcss: 8.5.23
+    transitivePeerDependencies:
+      - '@emnapi/core'
+      - '@emnapi/runtime'
+
+  '@pandacss/preset-base@2.7.0':
+    dependencies:
+      '@pandacss/types': 2.7.0
+
+  '@pandacss/preset-panda@2.7.0':
+    dependencies:
+      '@pandacss/types': 2.7.0
+
+  '@pandacss/types@2.7.0': {}
+
+  '@parcel/watcher-android-arm64@2.5.6':
+    optional: true
+
+  '@parcel/watcher-darwin-arm64@2.5.6':
+    optional: true
+
+  '@parcel/watcher-darwin-x64@2.5.6':
+    optional: true
+
+  '@parcel/watcher-freebsd-x64@2.5.6':
+    optional: true
+
+  '@parcel/watcher-linux-arm-glibc@2.5.6':
+    optional: true
+
+  '@parcel/watcher-linux-arm-musl@2.5.6':
+    optional: true
+
+  '@parcel/watcher-linux-arm64-glibc@2.5.6':
+    optional: true
+
+  '@parcel/watcher-linux-arm64-musl@2.5.6':
+    optional: true
+
+  '@parcel/watcher-linux-x64-glibc@2.5.6':
+    optional: true
+
+  '@parcel/watcher-linux-x64-musl@2.5.6':
+    optional: true
+
+  '@parcel/watcher-win32-arm64@2.5.6':
+    optional: true
+
+  '@parcel/watcher-win32-ia32@2.5.6':
+    optional: true
+
+  '@parcel/watcher-win32-x64@2.5.6':
+    optional: true
+
+  '@parcel/watcher@2.5.6':
+    dependencies:
+      detect-libc: 2.1.2
+      is-glob: 4.0.3
+      node-addon-api: 7.1.1
+      picomatch: 4.0.7
+    optionalDependencies:
+      '@parcel/watcher-android-arm64': 2.5.6
+      '@parcel/watcher-darwin-arm64': 2.5.6
+      '@parcel/watcher-darwin-x64': 2.5.6
+      '@parcel/watcher-freebsd-x64': 2.5.6
+      '@parcel/watcher-linux-arm-glibc': 2.5.6
+      '@parcel/watcher-linux-arm-musl': 2.5.6
+      '@parcel/watcher-linux-arm64-glibc': 2.5.6
+      '@parcel/watcher-linux-arm64-musl': 2.5.6
+      '@parcel/watcher-linux-x64-glibc': 2.5.6
+      '@parcel/watcher-linux-x64-musl': 2.5.6
+      '@parcel/watcher-win32-arm64': 2.5.6
+      '@parcel/watcher-win32-ia32': 2.5.6
+      '@parcel/watcher-win32-x64': 2.5.6
+
+  '@rolldown/binding-android-arm-eabi@1.2.7':
+    optional: true
+
+  '@rolldown/binding-android-arm64@1.2.7':
+    optional: true
+
+  '@rolldown/binding-darwin-arm64@1.2.7':
+    optional: true
+
+  '@rolldown/binding-darwin-x64@1.2.7':
+    optional: true
+
+  '@rolldown/binding-freebsd-x64@1.2.7':
+    optional: true
+
+  '@rolldown/binding-linux-arm-gnueabihf@1.2.7':
+    optional: true
+
+  '@rolldown/binding-linux-arm64-gnu@1.2.7':
+    optional: true
+
+  '@rolldown/binding-linux-arm64-musl@1.2.7':
+    optional: true
+
+  '@rolldown/binding-linux-ppc64-gnu@1.2.7':
+    optional: true
+
+  '@rolldown/binding-linux-s390x-gnu@1.2.7':
+    optional: true
+
+  '@rolldown/binding-linux-x64-gnu@1.2.7':
+    optional: true
+
+  '@rolldown/binding-linux-x64-musl@1.2.7':
+    optional: true
+
+  '@rolldown/binding-openharmony-arm64@1.2.7':
+    optional: true
+
+  '@rolldown/binding-win32-arm64-msvc@1.2.7':
+    optional: true
+
+  '@rolldown/binding-win32-x64-msvc@1.2.7':
+    optional: true
+
+  '@rolldown/pluginutils@1.1.2': {}
+
   '@swc/helpers@0.5.24': {}
+
+  '@tybys/wasm-util@0.10.5':
+    dependencies:
+      tslib: 2.9.1
 
   '@types/node@20.19.43':
     dependencies:
@@ -817,16 +2215,626 @@ snapshots:
     dependencies:
       csstype: 3.2.4
 
+  '@zag-js/accordion@1.49.2':
+    dependencies:
+      '@zag-js/anatomy': 1.49.2
+      '@zag-js/core': 1.49.2
+      '@zag-js/dom-query': 1.49.2
+      '@zag-js/types': 1.49.2
+      '@zag-js/utils': 1.49.2
+
+  '@zag-js/anatomy@1.49.2': {}
+
+  '@zag-js/angle-slider@1.49.2':
+    dependencies:
+      '@zag-js/anatomy': 1.49.2
+      '@zag-js/core': 1.49.2
+      '@zag-js/dom-query': 1.49.2
+      '@zag-js/rect-utils': 1.49.2
+      '@zag-js/types': 1.49.2
+      '@zag-js/utils': 1.49.2
+
+  '@zag-js/aria-hidden@1.49.2':
+    dependencies:
+      '@zag-js/dom-query': 1.49.2
+
+  '@zag-js/async-list@1.49.2':
+    dependencies:
+      '@zag-js/core': 1.49.2
+      '@zag-js/utils': 1.49.2
+
+  '@zag-js/auto-resize@1.49.2':
+    dependencies:
+      '@zag-js/dom-query': 1.49.2
+
+  '@zag-js/avatar@1.49.2':
+    dependencies:
+      '@zag-js/anatomy': 1.49.2
+      '@zag-js/core': 1.49.2
+      '@zag-js/dom-query': 1.49.2
+      '@zag-js/types': 1.49.2
+      '@zag-js/utils': 1.49.2
+
+  '@zag-js/carousel@1.49.2':
+    dependencies:
+      '@zag-js/anatomy': 1.49.2
+      '@zag-js/core': 1.49.2
+      '@zag-js/dom-query': 1.49.2
+      '@zag-js/scroll-snap': 1.49.2
+      '@zag-js/types': 1.49.2
+      '@zag-js/utils': 1.49.2
+
+  '@zag-js/cascade-select@1.49.2':
+    dependencies:
+      '@zag-js/anatomy': 1.49.2
+      '@zag-js/collection': 1.49.2
+      '@zag-js/core': 1.49.2
+      '@zag-js/dismissable': 1.49.2
+      '@zag-js/dom-query': 1.49.2
+      '@zag-js/focus-visible': 1.49.2
+      '@zag-js/popper': 1.49.2
+      '@zag-js/rect-utils': 1.49.2
+      '@zag-js/types': 1.49.2
+      '@zag-js/utils': 1.49.2
+
+  '@zag-js/checkbox@1.49.2':
+    dependencies:
+      '@zag-js/anatomy': 1.49.2
+      '@zag-js/core': 1.49.2
+      '@zag-js/dom-query': 1.49.2
+      '@zag-js/focus-visible': 1.49.2
+      '@zag-js/types': 1.49.2
+      '@zag-js/utils': 1.49.2
+
+  '@zag-js/clipboard@1.49.2':
+    dependencies:
+      '@zag-js/anatomy': 1.49.2
+      '@zag-js/core': 1.49.2
+      '@zag-js/dom-query': 1.49.2
+      '@zag-js/types': 1.49.2
+      '@zag-js/utils': 1.49.2
+
+  '@zag-js/collapsible@1.49.2':
+    dependencies:
+      '@zag-js/anatomy': 1.49.2
+      '@zag-js/core': 1.49.2
+      '@zag-js/dom-query': 1.49.2
+      '@zag-js/types': 1.49.2
+      '@zag-js/utils': 1.49.2
+
+  '@zag-js/collection@1.49.2':
+    dependencies:
+      '@zag-js/utils': 1.49.2
+
+  '@zag-js/color-picker@1.49.2':
+    dependencies:
+      '@zag-js/anatomy': 1.49.2
+      '@zag-js/color-utils': 1.49.2
+      '@zag-js/core': 1.49.2
+      '@zag-js/dismissable': 1.49.2
+      '@zag-js/dom-query': 1.49.2
+      '@zag-js/popper': 1.49.2
+      '@zag-js/types': 1.49.2
+      '@zag-js/utils': 1.49.2
+
+  '@zag-js/color-utils@1.49.2':
+    dependencies:
+      '@zag-js/utils': 1.49.2
+
+  '@zag-js/combobox@1.49.2':
+    dependencies:
+      '@zag-js/anatomy': 1.49.2
+      '@zag-js/collection': 1.49.2
+      '@zag-js/core': 1.49.2
+      '@zag-js/dismissable': 1.49.2
+      '@zag-js/dom-query': 1.49.2
+      '@zag-js/focus-visible': 1.49.2
+      '@zag-js/live-region': 1.49.2
+      '@zag-js/popper': 1.49.2
+      '@zag-js/types': 1.49.2
+      '@zag-js/utils': 1.49.2
+
+  '@zag-js/core@1.49.2':
+    dependencies:
+      '@zag-js/dom-query': 1.49.2
+      '@zag-js/utils': 1.49.2
+
+  '@zag-js/date-input@1.49.2(@internationalized/date@3.12.4)':
+    dependencies:
+      '@internationalized/date': 3.12.4
+      '@zag-js/anatomy': 1.49.2
+      '@zag-js/core': 1.49.2
+      '@zag-js/date-utils': 1.49.2(@internationalized/date@3.12.4)
+      '@zag-js/dom-query': 1.49.2
+      '@zag-js/live-region': 1.49.2
+      '@zag-js/types': 1.49.2
+      '@zag-js/utils': 1.49.2
+
+  '@zag-js/date-picker@1.49.2(@internationalized/date@3.12.4)':
+    dependencies:
+      '@internationalized/date': 3.12.4
+      '@zag-js/anatomy': 1.49.2
+      '@zag-js/core': 1.49.2
+      '@zag-js/date-utils': 1.49.2(@internationalized/date@3.12.4)
+      '@zag-js/dismissable': 1.49.2
+      '@zag-js/dom-query': 1.49.2
+      '@zag-js/live-region': 1.49.2
+      '@zag-js/popper': 1.49.2
+      '@zag-js/types': 1.49.2
+      '@zag-js/utils': 1.49.2
+
+  '@zag-js/date-utils@1.49.2(@internationalized/date@3.12.4)':
+    dependencies:
+      '@internationalized/date': 3.12.4
+
+  '@zag-js/dialog@1.49.2':
+    dependencies:
+      '@zag-js/anatomy': 1.49.2
+      '@zag-js/aria-hidden': 1.49.2
+      '@zag-js/core': 1.49.2
+      '@zag-js/dismissable': 1.49.2
+      '@zag-js/dom-query': 1.49.2
+      '@zag-js/focus-trap': 1.49.2
+      '@zag-js/remove-scroll': 1.49.2
+      '@zag-js/types': 1.49.2
+      '@zag-js/utils': 1.49.2
+
+  '@zag-js/dismissable@1.49.2':
+    dependencies:
+      '@zag-js/dom-query': 1.49.2
+      '@zag-js/interact-outside': 1.49.2
+      '@zag-js/utils': 1.49.2
+
+  '@zag-js/dom-query@1.49.2':
+    dependencies:
+      '@zag-js/types': 1.49.2
+
+  '@zag-js/drawer@1.49.2':
+    dependencies:
+      '@zag-js/anatomy': 1.49.2
+      '@zag-js/aria-hidden': 1.49.2
+      '@zag-js/core': 1.49.2
+      '@zag-js/dismissable': 1.49.2
+      '@zag-js/dom-query': 1.49.2
+      '@zag-js/focus-trap': 1.49.2
+      '@zag-js/remove-scroll': 1.49.2
+      '@zag-js/types': 1.49.2
+      '@zag-js/utils': 1.49.2
+
+  '@zag-js/editable@1.49.2':
+    dependencies:
+      '@zag-js/anatomy': 1.49.2
+      '@zag-js/core': 1.49.2
+      '@zag-js/dom-query': 1.49.2
+      '@zag-js/interact-outside': 1.49.2
+      '@zag-js/types': 1.49.2
+      '@zag-js/utils': 1.49.2
+
+  '@zag-js/file-upload@1.49.2':
+    dependencies:
+      '@zag-js/anatomy': 1.49.2
+      '@zag-js/core': 1.49.2
+      '@zag-js/dom-query': 1.49.2
+      '@zag-js/file-utils': 1.49.2
+      '@zag-js/i18n-utils': 1.49.2
+      '@zag-js/types': 1.49.2
+      '@zag-js/utils': 1.49.2
+
+  '@zag-js/file-utils@1.49.2':
+    dependencies:
+      '@zag-js/i18n-utils': 1.49.2
+
+  '@zag-js/floating-panel@1.49.2':
+    dependencies:
+      '@zag-js/anatomy': 1.49.2
+      '@zag-js/core': 1.49.2
+      '@zag-js/dom-query': 1.49.2
+      '@zag-js/rect-utils': 1.49.2
+      '@zag-js/types': 1.49.2
+      '@zag-js/utils': 1.49.2
+
+  '@zag-js/focus-trap@1.49.2':
+    dependencies:
+      '@zag-js/dom-query': 1.49.2
+
+  '@zag-js/focus-visible@1.49.2':
+    dependencies:
+      '@zag-js/dom-query': 1.49.2
+
+  '@zag-js/highlight-word@1.49.2': {}
+
+  '@zag-js/hotkeys@1.49.2':
+    dependencies:
+      '@zag-js/dom-query': 1.49.2
+
+  '@zag-js/hover-card@1.49.2':
+    dependencies:
+      '@zag-js/anatomy': 1.49.2
+      '@zag-js/core': 1.49.2
+      '@zag-js/dismissable': 1.49.2
+      '@zag-js/dom-query': 1.49.2
+      '@zag-js/popper': 1.49.2
+      '@zag-js/types': 1.49.2
+      '@zag-js/utils': 1.49.2
+
+  '@zag-js/i18n-utils@1.49.2':
+    dependencies:
+      '@zag-js/dom-query': 1.49.2
+
+  '@zag-js/image-cropper@1.49.2':
+    dependencies:
+      '@zag-js/anatomy': 1.49.2
+      '@zag-js/core': 1.49.2
+      '@zag-js/dom-query': 1.49.2
+      '@zag-js/types': 1.49.2
+      '@zag-js/utils': 1.49.2
+
+  '@zag-js/interact-outside@1.49.2':
+    dependencies:
+      '@zag-js/dom-query': 1.49.2
+      '@zag-js/utils': 1.49.2
+
+  '@zag-js/json-tree-utils@1.49.2': {}
+
+  '@zag-js/listbox@1.49.2':
+    dependencies:
+      '@zag-js/anatomy': 1.49.2
+      '@zag-js/collection': 1.49.2
+      '@zag-js/core': 1.49.2
+      '@zag-js/dom-query': 1.49.2
+      '@zag-js/focus-visible': 1.49.2
+      '@zag-js/types': 1.49.2
+      '@zag-js/utils': 1.49.2
+
+  '@zag-js/live-region@1.49.2': {}
+
+  '@zag-js/marquee@1.49.2':
+    dependencies:
+      '@zag-js/anatomy': 1.49.2
+      '@zag-js/core': 1.49.2
+      '@zag-js/dom-query': 1.49.2
+      '@zag-js/types': 1.49.2
+      '@zag-js/utils': 1.49.2
+
+  '@zag-js/menu@1.49.2':
+    dependencies:
+      '@zag-js/anatomy': 1.49.2
+      '@zag-js/core': 1.49.2
+      '@zag-js/dismissable': 1.49.2
+      '@zag-js/dom-query': 1.49.2
+      '@zag-js/focus-visible': 1.49.2
+      '@zag-js/popper': 1.49.2
+      '@zag-js/rect-utils': 1.49.2
+      '@zag-js/types': 1.49.2
+      '@zag-js/utils': 1.49.2
+
+  '@zag-js/navigation-menu@1.49.2':
+    dependencies:
+      '@zag-js/anatomy': 1.49.2
+      '@zag-js/core': 1.49.2
+      '@zag-js/dismissable': 1.49.2
+      '@zag-js/dom-query': 1.49.2
+      '@zag-js/types': 1.49.2
+      '@zag-js/utils': 1.49.2
+
+  '@zag-js/number-input@1.49.2':
+    dependencies:
+      '@internationalized/number': 3.6.10
+      '@zag-js/anatomy': 1.49.2
+      '@zag-js/core': 1.49.2
+      '@zag-js/dom-query': 1.49.2
+      '@zag-js/types': 1.49.2
+      '@zag-js/utils': 1.49.2
+
+  '@zag-js/pagination@1.49.2':
+    dependencies:
+      '@zag-js/anatomy': 1.49.2
+      '@zag-js/core': 1.49.2
+      '@zag-js/dom-query': 1.49.2
+      '@zag-js/types': 1.49.2
+      '@zag-js/utils': 1.49.2
+
+  '@zag-js/password-input@1.49.2':
+    dependencies:
+      '@zag-js/anatomy': 1.49.2
+      '@zag-js/core': 1.49.2
+      '@zag-js/dom-query': 1.49.2
+      '@zag-js/types': 1.49.2
+      '@zag-js/utils': 1.49.2
+
+  '@zag-js/pin-input@1.49.2':
+    dependencies:
+      '@zag-js/anatomy': 1.49.2
+      '@zag-js/core': 1.49.2
+      '@zag-js/dom-query': 1.49.2
+      '@zag-js/types': 1.49.2
+      '@zag-js/utils': 1.49.2
+
+  '@zag-js/popover@1.49.2':
+    dependencies:
+      '@zag-js/anatomy': 1.49.2
+      '@zag-js/aria-hidden': 1.49.2
+      '@zag-js/core': 1.49.2
+      '@zag-js/dismissable': 1.49.2
+      '@zag-js/dom-query': 1.49.2
+      '@zag-js/focus-trap': 1.49.2
+      '@zag-js/popper': 1.49.2
+      '@zag-js/remove-scroll': 1.49.2
+      '@zag-js/types': 1.49.2
+      '@zag-js/utils': 1.49.2
+
+  '@zag-js/popper@1.49.2':
+    dependencies:
+      '@floating-ui/dom': 1.8.0
+      '@zag-js/dom-query': 1.49.2
+      '@zag-js/utils': 1.49.2
+
+  '@zag-js/presence@1.49.2':
+    dependencies:
+      '@zag-js/core': 1.49.2
+      '@zag-js/dom-query': 1.49.2
+      '@zag-js/types': 1.49.2
+
+  '@zag-js/progress@1.49.2':
+    dependencies:
+      '@zag-js/anatomy': 1.49.2
+      '@zag-js/core': 1.49.2
+      '@zag-js/dom-query': 1.49.2
+      '@zag-js/types': 1.49.2
+      '@zag-js/utils': 1.49.2
+
+  '@zag-js/qr-code@1.49.2':
+    dependencies:
+      '@zag-js/anatomy': 1.49.2
+      '@zag-js/core': 1.49.2
+      '@zag-js/dom-query': 1.49.2
+      '@zag-js/types': 1.49.2
+      '@zag-js/utils': 1.49.2
+      proxy-memoize: 3.0.1
+      uqr: 0.1.3
+
+  '@zag-js/radio-group@1.49.2':
+    dependencies:
+      '@zag-js/anatomy': 1.49.2
+      '@zag-js/core': 1.49.2
+      '@zag-js/dom-query': 1.49.2
+      '@zag-js/focus-visible': 1.49.2
+      '@zag-js/types': 1.49.2
+      '@zag-js/utils': 1.49.2
+
+  '@zag-js/rating-group@1.49.2':
+    dependencies:
+      '@zag-js/anatomy': 1.49.2
+      '@zag-js/core': 1.49.2
+      '@zag-js/dom-query': 1.49.2
+      '@zag-js/types': 1.49.2
+      '@zag-js/utils': 1.49.2
+
+  '@zag-js/react@1.49.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+    dependencies:
+      '@zag-js/core': 1.49.2
+      '@zag-js/store': 1.49.2
+      '@zag-js/types': 1.49.2
+      '@zag-js/utils': 1.49.2
+      react: 19.3.1
+      react-dom: 19.3.1(react@19.3.1)
+
+  '@zag-js/rect-utils@1.49.2': {}
+
+  '@zag-js/remove-scroll@1.49.2':
+    dependencies:
+      '@zag-js/dom-query': 1.49.2
+
+  '@zag-js/scroll-area@1.49.2':
+    dependencies:
+      '@zag-js/anatomy': 1.49.2
+      '@zag-js/core': 1.49.2
+      '@zag-js/dom-query': 1.49.2
+      '@zag-js/types': 1.49.2
+      '@zag-js/utils': 1.49.2
+
+  '@zag-js/scroll-snap@1.49.2':
+    dependencies:
+      '@zag-js/dom-query': 1.49.2
+
+  '@zag-js/select@1.49.2':
+    dependencies:
+      '@zag-js/anatomy': 1.49.2
+      '@zag-js/collection': 1.49.2
+      '@zag-js/core': 1.49.2
+      '@zag-js/dismissable': 1.49.2
+      '@zag-js/dom-query': 1.49.2
+      '@zag-js/focus-visible': 1.49.2
+      '@zag-js/popper': 1.49.2
+      '@zag-js/types': 1.49.2
+      '@zag-js/utils': 1.49.2
+
+  '@zag-js/signature-pad@1.49.2':
+    dependencies:
+      '@zag-js/anatomy': 1.49.2
+      '@zag-js/core': 1.49.2
+      '@zag-js/dom-query': 1.49.2
+      '@zag-js/types': 1.49.2
+      '@zag-js/utils': 1.49.2
+      perfect-freehand: 1.2.3
+
+  '@zag-js/slider@1.49.2':
+    dependencies:
+      '@zag-js/anatomy': 1.49.2
+      '@zag-js/core': 1.49.2
+      '@zag-js/dom-query': 1.49.2
+      '@zag-js/types': 1.49.2
+      '@zag-js/utils': 1.49.2
+
+  '@zag-js/splitter@1.49.2':
+    dependencies:
+      '@zag-js/anatomy': 1.49.2
+      '@zag-js/core': 1.49.2
+      '@zag-js/dom-query': 1.49.2
+      '@zag-js/types': 1.49.2
+      '@zag-js/utils': 1.49.2
+
+  '@zag-js/steps@1.49.2':
+    dependencies:
+      '@zag-js/anatomy': 1.49.2
+      '@zag-js/core': 1.49.2
+      '@zag-js/dom-query': 1.49.2
+      '@zag-js/types': 1.49.2
+      '@zag-js/utils': 1.49.2
+
+  '@zag-js/store@1.49.2':
+    dependencies:
+      proxy-compare: 3.0.1
+
+  '@zag-js/switch@1.49.2':
+    dependencies:
+      '@zag-js/anatomy': 1.49.2
+      '@zag-js/core': 1.49.2
+      '@zag-js/dom-query': 1.49.2
+      '@zag-js/focus-visible': 1.49.2
+      '@zag-js/types': 1.49.2
+      '@zag-js/utils': 1.49.2
+
+  '@zag-js/tabs@1.49.2':
+    dependencies:
+      '@zag-js/anatomy': 1.49.2
+      '@zag-js/core': 1.49.2
+      '@zag-js/dom-query': 1.49.2
+      '@zag-js/types': 1.49.2
+      '@zag-js/utils': 1.49.2
+
+  '@zag-js/tags-input@1.49.2':
+    dependencies:
+      '@zag-js/anatomy': 1.49.2
+      '@zag-js/auto-resize': 1.49.2
+      '@zag-js/core': 1.49.2
+      '@zag-js/dom-query': 1.49.2
+      '@zag-js/interact-outside': 1.49.2
+      '@zag-js/live-region': 1.49.2
+      '@zag-js/types': 1.49.2
+      '@zag-js/utils': 1.49.2
+
+  '@zag-js/timer@1.49.2':
+    dependencies:
+      '@zag-js/anatomy': 1.49.2
+      '@zag-js/core': 1.49.2
+      '@zag-js/dom-query': 1.49.2
+      '@zag-js/types': 1.49.2
+      '@zag-js/utils': 1.49.2
+
+  '@zag-js/toast@1.49.2':
+    dependencies:
+      '@zag-js/anatomy': 1.49.2
+      '@zag-js/core': 1.49.2
+      '@zag-js/dismissable': 1.49.2
+      '@zag-js/dom-query': 1.49.2
+      '@zag-js/types': 1.49.2
+      '@zag-js/utils': 1.49.2
+
+  '@zag-js/toc@1.49.2':
+    dependencies:
+      '@zag-js/anatomy': 1.49.2
+      '@zag-js/core': 1.49.2
+      '@zag-js/dom-query': 1.49.2
+      '@zag-js/types': 1.49.2
+      '@zag-js/utils': 1.49.2
+
+  '@zag-js/toggle-group@1.49.2':
+    dependencies:
+      '@zag-js/anatomy': 1.49.2
+      '@zag-js/core': 1.49.2
+      '@zag-js/dom-query': 1.49.2
+      '@zag-js/types': 1.49.2
+      '@zag-js/utils': 1.49.2
+
+  '@zag-js/toggle@1.49.2':
+    dependencies:
+      '@zag-js/anatomy': 1.49.2
+      '@zag-js/core': 1.49.2
+      '@zag-js/dom-query': 1.49.2
+      '@zag-js/types': 1.49.2
+      '@zag-js/utils': 1.49.2
+
+  '@zag-js/tooltip@1.49.2':
+    dependencies:
+      '@zag-js/anatomy': 1.49.2
+      '@zag-js/core': 1.49.2
+      '@zag-js/dom-query': 1.49.2
+      '@zag-js/focus-visible': 1.49.2
+      '@zag-js/popper': 1.49.2
+      '@zag-js/types': 1.49.2
+      '@zag-js/utils': 1.49.2
+
+  '@zag-js/tour@1.49.2':
+    dependencies:
+      '@zag-js/anatomy': 1.49.2
+      '@zag-js/core': 1.49.2
+      '@zag-js/dismissable': 1.49.2
+      '@zag-js/dom-query': 1.49.2
+      '@zag-js/focus-trap': 1.49.2
+      '@zag-js/interact-outside': 1.49.2
+      '@zag-js/popper': 1.49.2
+      '@zag-js/types': 1.49.2
+      '@zag-js/utils': 1.49.2
+
+  '@zag-js/tree-view@1.49.2':
+    dependencies:
+      '@zag-js/anatomy': 1.49.2
+      '@zag-js/collection': 1.49.2
+      '@zag-js/core': 1.49.2
+      '@zag-js/dom-query': 1.49.2
+      '@zag-js/types': 1.49.2
+      '@zag-js/utils': 1.49.2
+
+  '@zag-js/types@1.49.2':
+    dependencies:
+      csstype: 3.2.4
+
+  '@zag-js/utils@1.49.2': {}
+
+  ansi-regex@6.6.0: {}
+
   baseline-browser-mapping@2.11.44: {}
 
   caniuse-lite@1.0.30001832: {}
+
+  citty@0.2.2: {}
 
   client-only@0.0.1: {}
 
   csstype@3.2.4: {}
 
-  detect-libc@2.1.2:
-    optional: true
+  detect-libc@2.1.2: {}
+
+  emoji-regex@10.6.0: {}
+
+  fast-string-truncated-width@3.0.3: {}
+
+  fast-string-width@3.0.2:
+    dependencies:
+      fast-string-truncated-width: 3.0.3
+
+  fast-wrap-ansi@0.2.4:
+    dependencies:
+      fast-string-width: 3.0.2
+
+  fflate@0.8.3: {}
+
+  get-east-asian-width@1.7.0: {}
+
+  get-tsconfig@4.14.7:
+    dependencies:
+      resolve-pkg-maps: 1.0.0
+
+  is-extglob@2.1.1: {}
+
+  is-glob@4.0.3:
+    dependencies:
+      is-extglob: 2.1.1
+
+  javascript-stringify@2.1.0: {}
+
+  microdiff@1.5.0: {}
 
   nanoid@3.3.20: {}
 
@@ -857,7 +2865,59 @@ snapshots:
       - '@types/node'
       - babel-plugin-macros
 
+  node-addon-api@7.1.1: {}
+
+  oxfmt@0.82.0:
+    dependencies:
+      tinypool: 2.2.0
+    optionalDependencies:
+      '@oxfmt/binding-android-arm-eabi': 0.82.0
+      '@oxfmt/binding-android-arm64': 0.82.0
+      '@oxfmt/binding-darwin-arm64': 0.82.0
+      '@oxfmt/binding-darwin-x64': 0.82.0
+      '@oxfmt/binding-freebsd-x64': 0.82.0
+      '@oxfmt/binding-linux-arm-gnueabihf': 0.82.0
+      '@oxfmt/binding-linux-arm-musleabihf': 0.82.0
+      '@oxfmt/binding-linux-arm64-gnu': 0.82.0
+      '@oxfmt/binding-linux-arm64-musl': 0.82.0
+      '@oxfmt/binding-linux-ppc64-gnu': 0.82.0
+      '@oxfmt/binding-linux-riscv64-gnu': 0.82.0
+      '@oxfmt/binding-linux-riscv64-musl': 0.82.0
+      '@oxfmt/binding-linux-s390x-gnu': 0.82.0
+      '@oxfmt/binding-linux-x64-gnu': 0.82.0
+      '@oxfmt/binding-linux-x64-musl': 0.82.0
+      '@oxfmt/binding-openharmony-arm64': 0.82.0
+      '@oxfmt/binding-win32-arm64-msvc': 0.82.0
+      '@oxfmt/binding-win32-ia32-msvc': 0.82.0
+      '@oxfmt/binding-win32-x64-msvc': 0.82.0
+
+  oxlint@1.97.0:
+    optionalDependencies:
+      '@oxlint/binding-android-arm-eabi': 1.97.0
+      '@oxlint/binding-android-arm64': 1.97.0
+      '@oxlint/binding-darwin-arm64': 1.97.0
+      '@oxlint/binding-darwin-x64': 1.97.0
+      '@oxlint/binding-freebsd-x64': 1.97.0
+      '@oxlint/binding-linux-arm-gnueabihf': 1.97.0
+      '@oxlint/binding-linux-arm-musleabihf': 1.97.0
+      '@oxlint/binding-linux-arm64-gnu': 1.97.0
+      '@oxlint/binding-linux-arm64-musl': 1.97.0
+      '@oxlint/binding-linux-ppc64-gnu': 1.97.0
+      '@oxlint/binding-linux-riscv64-gnu': 1.97.0
+      '@oxlint/binding-linux-riscv64-musl': 1.97.0
+      '@oxlint/binding-linux-s390x-gnu': 1.97.0
+      '@oxlint/binding-linux-x64-gnu': 1.97.0
+      '@oxlint/binding-linux-x64-musl': 1.97.0
+      '@oxlint/binding-openharmony-arm64': 1.97.0
+      '@oxlint/binding-win32-arm64-msvc': 1.97.0
+      '@oxlint/binding-win32-ia32-msvc': 1.97.0
+      '@oxlint/binding-win32-x64-msvc': 1.97.0
+
+  perfect-freehand@1.2.3: {}
+
   picocolors@1.1.1: {}
+
+  picomatch@4.0.7: {}
 
   postcss@8.5.23:
     dependencies:
@@ -865,12 +2925,41 @@ snapshots:
       picocolors: 1.1.1
       source-map-js: 1.3.0
 
+  proxy-compare@3.0.1: {}
+
+  proxy-memoize@3.0.1:
+    dependencies:
+      proxy-compare: 3.0.1
+
   react-dom@19.3.1(react@19.3.1):
     dependencies:
       react: 19.3.1
       scheduler: 0.28.0
 
   react@19.3.1: {}
+
+  resolve-pkg-maps@1.0.0: {}
+
+  rolldown@1.2.7:
+    dependencies:
+      '@oxc-project/types': 0.148.0
+      '@rolldown/pluginutils': 1.1.2
+    optionalDependencies:
+      '@rolldown/binding-android-arm-eabi': 1.2.7
+      '@rolldown/binding-android-arm64': 1.2.7
+      '@rolldown/binding-darwin-arm64': 1.2.7
+      '@rolldown/binding-darwin-x64': 1.2.7
+      '@rolldown/binding-freebsd-x64': 1.2.7
+      '@rolldown/binding-linux-arm-gnueabihf': 1.2.7
+      '@rolldown/binding-linux-arm64-gnu': 1.2.7
+      '@rolldown/binding-linux-arm64-musl': 1.2.7
+      '@rolldown/binding-linux-ppc64-gnu': 1.2.7
+      '@rolldown/binding-linux-s390x-gnu': 1.2.7
+      '@rolldown/binding-linux-x64-gnu': 1.2.7
+      '@rolldown/binding-linux-x64-musl': 1.2.7
+      '@rolldown/binding-openharmony-arm64': 1.2.7
+      '@rolldown/binding-win32-arm64-msvc': 1.2.7
+      '@rolldown/binding-win32-x64-msvc': 1.2.7
 
   scheduler@0.28.0: {}
 
@@ -911,16 +3000,31 @@ snapshots:
       '@types/node': 20.19.43
     optional: true
 
+  sisteransi@1.0.5: {}
+
   source-map-js@1.3.0: {}
+
+  string-width@7.2.0:
+    dependencies:
+      emoji-regex: 10.6.0
+      get-east-asian-width: 1.7.0
+      strip-ansi: 7.2.0
+
+  strip-ansi@7.2.0:
+    dependencies:
+      ansi-regex: 6.6.0
 
   styled-jsx@5.1.6(react@19.3.1):
     dependencies:
       client-only: 0.0.1
       react: 19.3.1
 
-  tslib@2.9.1:
-    optional: true
+  tinypool@2.2.0: {}
+
+  tslib@2.9.1: {}
 
   typescript@5.9.3: {}
 
   undici-types@6.21.0: {}
+
+  uqr@0.1.3: {}
