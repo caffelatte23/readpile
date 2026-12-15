@@ -198,6 +198,9 @@ importers:
         specifier: 19.3.1
         version: 19.3.1(react@19.3.1)
     devDependencies:
+      '@caffelatte23/oxc-config':
+        specifier: 0.1.0
+        version: 0.1.0(oxfmt@0.82.0)(oxlint@1.97.0)
       '@pandacss/dev':
         specifier: ^2.7.0
         version: 2.7.0(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)(postcss@8.5.23)
@@ -233,6 +236,12 @@ packages:
     peerDependencies:
       react: '>=18.0.0'
       react-dom: '>=18.0.0'
+
+  '@caffelatte23/oxc-config@0.1.0':
+    resolution: {integrity: sha512-SiQz4UeKFvgqdRX9P4mB9YH/eB9txDWqGLhWjYnAp+fCdc+tEPzeZFxyHtyscFnhhWKFqd3U5SLRYlIFKL3+Jw==}
+    peerDependencies:
+      oxfmt: '>=0.55.0'
+      oxlint: '>=1.70.0'
 
   '@clack/core@1.4.3':
     resolution: {integrity: sha512-/kr3UWNtdJfxZtPgDqUOmG2pvwlmcLGheex5yiZKdwbzZJxhV+HMNR9QNmyY5cGwTNV6LrR7Jtp+KjhUAP1qBQ==}
@@ -1639,6 +1648,11 @@ snapshots:
       '@zag-js/utils': 1.49.2
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
+
+  '@caffelatte23/oxc-config@0.1.0(oxfmt@0.82.0)(oxlint@1.97.0)':
+    dependencies:
+      oxfmt: 0.82.0
+      oxlint: 1.97.0
 
   '@clack/core@1.4.3':
     dependencies:

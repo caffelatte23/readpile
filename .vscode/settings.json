@@ -1,0 +1,9 @@
+{
+  "editor.formatOnSave": true,
+  "[typescript][javascript][javascriptreact][typescriptreact]": {
+    "editor.defaultFormatter": "oxc.oxc-vscode"
+  },
+  "[typescriptreact]": {
+    "editor.defaultFormatter": "oxc.oxc-vscode"
+  }
+}

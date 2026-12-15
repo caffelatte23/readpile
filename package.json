@@ -2,6 +2,7 @@
   "name": "readpile",
   "version": "0.1.0",
   "private": true,
+  "type": "module",
   "scripts": {
     "prepare": "panda codegen",
     "dev": "next dev",
@@ -15,6 +16,7 @@
     "react-dom": "19.3.1"
   },
   "devDependencies": {
+    "@caffelatte23/oxc-config": "0.1.0",
     "@pandacss/dev": "^2.7.0",
     "@pandacss/preset-base": "2.7.0",
     "@pandacss/preset-panda": "2.7.0",
